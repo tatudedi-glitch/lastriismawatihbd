@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selamat Ulang Tahun ATIK ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    overflow:hidden;
+    font-family:"Segoe UI",sans-serif;
+    color:white;
+
+    background:
+        radial-gradient(circle at 15% 20%,#ffc4d6,transparent 32%),
+        radial-gradient(circle at 85% 80%,#ff9bb9,transparent 35%),
+        linear-gradient(135deg,#ff5b8b,#ff91b5);
+}
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.background{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+}
+
+.bg-heart{
+    position:absolute;
+    bottom:-60px;
+    font-size:24px;
+    animation:heartFloat 8s linear infinite;
+    opacity:.7;
+}
+
+.bg-heart:nth-child(1){left:3%;animation-delay:0s;}
+.bg-heart:nth-child(2){left:15%;animation-delay:2s;}
+.bg-heart:nth-child(3){left:30%;animation-delay:4s;}
+.bg-heart:nth-child(4){left:50%;animation-delay:1s;}
+.bg-heart:nth-child(5){left:68%;animation-delay:3s;}
+.bg-heart:nth-child(6){left:82%;animation-delay:5s;}
+.bg-heart:nth-child(7){left:95%;animation-delay:2.5s;}
+
+@keyframes heartFloat{
+    0%{
+        transform:translateY(0) rotate(0);
+        opacity:0;
+    }
+    20%{opacity:1;}
+    100%{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* =========================
+   INTRO
+========================= */
+
+.intro{
+    position:fixed;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    z-index:50;
+    pointer-events:none;
+
+    animation:introOut 1s ease forwards;
+    animation-delay:3s;
+}
+
+.intro h1{
+    font-size:38px;
+    text-shadow:0 5px 20px rgba(100,0,40,.4);
+}
+
+.intro p{
+    margin-top:10px;
+    font-size:15px;
+}
+
+@keyframes introOut{
+    to{
+        opacity:0;
+        visibility:hidden;
+        transform:scale(1.2);
+    }
+}
+
+/* =========================
+   BUNGA
+========================= */
+
+.flowers{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:5;
+}
+
+.flower{
+    position:absolute;
+    font-size:42px;
+
+    opacity:0;
+
+    animation:
+        flowerIn 1s cubic-bezier(.17,.67,.3,1.4)
+        forwards;
+}
+
+.f1{left:5%;top:15%;animation-delay:.2s;}
+.f2{left:17%;top:40%;animation-delay:.5s;}
+.f3{left:7%;bottom:12%;animation-delay:.8s;}
+.f4{left:28%;top:8%;animation-delay:1.1s;}
+.f5{right:28%;top:9%;animation-delay:1.4s;}
+.f6{right:8%;top:20%;animation-delay:1.7s;}
+.f7{right:17%;top:45%;animation-delay:2s;}
+.f8{right:5%;bottom:13%;animation-delay:2.3s;}
+.f9{left:40%;top:6%;animation-delay:2.6s;}
+.f10{right:40%;bottom:9%;animation-delay:2.9s;}
+
+@keyframes flowerIn{
+    0%{
+        opacity:0;
+        transform:
+            translateY(100px)
+            scale(.1)
+            rotate(-90deg);
+    }
+
+    65%{
+        opacity:1;
+        transform:
+            translateY(-15px)
+            scale(1.2)
+            rotate(15deg);
+    }
+
+    100%{
+        opacity:1;
+        transform:
+            translateY(0)
+            scale(1)
+            rotate(0);
+    }
+}
+
+/* =========================
+   FOTO
+========================= */
+
+.photos{
+    position:fixed;
+    inset:0;
+    z-index:10;
+    pointer-events:none;
+}
+
+.photo{
+    position:absolute;
+
+    width:145px;
+    height:175px;
+
+    padding:7px;
+
+    background:white;
+
+    border-radius:12px;
+
+    box-shadow:
+        0 12px 30px rgba(90,0,30,.35);
+
+    opacity:0;
+
+    overflow:hidden;
+}
+
+.photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:7px;
+}
+
+/* Posisi foto */
+
+.photo1{
+    left:3%;
+    top:18%;
+
+    transform:
+        translateX(-150px)
+        rotate(-12deg);
+
+    animation:
+        photoLeft 1.2s cubic-bezier(.17,.67,.3,1.3)
+        forwards;
+
+    animation-delay:3.6s;
+}
+
+.photo2{
+    right:3%;
+    top:18%;
+
+    transform:
+        translateX(150px)
+        rotate(12deg);
+
+    animation:
+        photoRight 1.2s cubic-bezier(.17,.67,.3,1.3)
+        forwards;
+
+    animation-delay:4s;
+}
+
+.photo3{
+    left:3%;
+    bottom:12%;
+
+    transform:
+        translateX(-150px)
+        rotate(10deg);
+
+    animation:
+        photoLeft 1.2s cubic-bezier(.17,.67,.3,1.3)
+        forwards;
+
+    animation-delay:4.4s;
+}
+
+.photo4{
+    right:3%;
+    bottom:12%;
+
+    transform:
+        translateX(150px)
+        rotate(-10deg);
+
+    animation:
+        photoRight 1.2s cubic-bezier(.17,.67,.3,1.3)
+        forwards;
+
+    animation-delay:4.8s;
+}
+
+@keyframes photoLeft{
+    0%{
+        opacity:0;
+        transform:
+            translateX(-180px)
+            scale(.5)
+            rotate(-25deg);
+    }
+
+    70%{
+        opacity:1;
+        transform:
+            translateX(15px)
+            scale(1.05)
+            rotate(5deg);
+    }
+
+    100%{
+        opacity:1;
+        transform:
+            translateX(0)
+            scale(1)
+            rotate(-5deg);
+    }
+}
+
+@keyframes photoRight{
+    0%{
+        opacity:0;
+        transform:
+            translateX(180px)
+            scale(.5)
+            rotate(25deg);
+    }
+
+    70%{
+        opacity:1;
+        transform:
+            translateX(-15px)
+            scale(1.05)
+            rotate(-5deg);
+    }
+
+    100%{
+        opacity:1;
+        transform:
+            translateX(0)
+            scale(1)
+            rotate(5deg);
+    }
+}
+
+/* =========================
+   CAKE
+========================= */
+
+.cake-area{
+    position:fixed;
+
+    left:50%;
+    top:50%;
+
+    transform:
+        translate(-50%,-50%)
+        scale(0);
+
+    z-index:20;
+
+    text-align:center;
+
+    opacity:0;
+
+    animation:
+        cakeIn 1.5s cubic-bezier(.17,.67,.3,1.4)
+        forwards;
+
+    animation-delay:5.4s;
+}
+
+.cake{
+    font-size:145px;
+
+    filter:
+        drop-shadow(
+            0 15px 25px
+            rgba(90,0,30,.35)
+        );
+
+    animation:cakeFloat 3s ease-in-out infinite;
+}
+
+@keyframes cakeIn{
+    0%{
+        opacity:0;
+        transform:
+            translate(-50%,-50%)
+            scale(0)
+            rotate(-15deg);
+    }
+
+    70%{
+        opacity:1;
+        transform:
+            translate(-50%,-50%)
+            scale(1.15)
+            rotate(5deg);
+    }
+
+    100%{
+        opacity:1;
+        transform:
+            translate(-50%,-50%)
+            scale(1)
+            rotate(0);
+    }
+}
+
+@keyframes cakeFloat{
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+}
+
+/* =========================
+   LILIN
+========================= */
+
+.candles{
+    position:absolute;
+
+    top:8px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+    gap:12px;
+
+    z-index:5;
+}
+
+.candle{
+    font-size:30px;
+
+    opacity:0;
+
+    animation:
+        candleIn .8s ease forwards;
+}
+
+.candle:nth-child(1){animation-delay:6.2s;}
+.candle:nth-child(2){animation-delay:6.5s;}
+.candle:nth-child(3){animation-delay:6.8s;}
+
+@keyframes candleIn{
+    0%{
+        opacity:0;
+        transform:
+            translateY(30px)
+            scale(.2);
+    }
+
+    70%{
+        transform:
+            translateY(-8px)
+            scale(1.2);
+    }
+
+    100%{
+        opacity:1;
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+/* =========================
+   CAHAYA LILIN
+========================= */
+
+.candle-glow{
+    position:absolute;
+
+    width:100px;
+    height:100px;
+
+    left:50%;
+    top:-20px;
+
+    transform:translateX(-50%);
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255,245,170,.55),
+            transparent 65%
+        );
+
+    filter:blur(5px);
+
+    opacity:0;
+
+    animation:
+        glow 1.5s ease-in-out infinite;
+
+    animation-delay:7s;
+}
+
+@keyframes glow{
+    0%,100%{
+        opacity:.3;
+        transform:
+            translateX(-50%)
+            scale(.8);
+    }
+
+    50%{
+        opacity:1;
+        transform:
+            translateX(-50%)
+            scale(1.2);
+    }
+}
+
+/* =========================
+   UCAPAN
+========================= */
+
+.message{
+    position:fixed;
+
+    left:50%;
+    bottom:8%;
+
+    transform:translateX(-50%);
+
+    width:90%;
+    max-width:500px;
+
+    text-align:center;
+
+    z-index:30;
+
+    opacity:0;
+
+    animation:
+        messageIn 1.2s ease forwards;
+
+    animation-delay:7.5s;
+}
+
+.message h2{
+    font-size:27px;
+
+    text-shadow:
+        0 4px 15px
+        rgba(100,0,40,.45);
+}
+
+.message p{
+    margin-top:7px;
+    font-size:14px;
+}
+
+@keyframes messageIn{
+    from{
+        opacity:0;
+        transform:
+            translateX(-50%)
+            translateY(25px);
+    }
+
+    to{
+        opacity:1;
+        transform:
+            translateX(-50%)
+            translateY(0);
+    }
+}
+
+/* =========================
+   SPARKLE
+========================= */
+
+.sparkles{
+    position:fixed;
+    inset:0;
+    z-index:25;
+    pointer-events:none;
+}
+
+.sparkle{
+    position:absolute;
+
+    font-size:24px;
+
+    opacity:0;
+
+    animation:
+        sparkle 1.5s infinite;
+}
+
+.s1{left:35%;top:30%;animation-delay:6s;}
+.s2{right:35%;top:32%;animation-delay:6.5s;}
+.s3{left:35%;bottom:25%;animation-delay:7s;}
+.s4{right:35%;bottom:25%;animation-delay:7.5s;}
+
+@keyframes sparkle{
+    0%{
+        opacity:0;
+        transform:scale(.2) rotate(0);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(1.3) rotate(180deg);
+    }
+
+    100%{
+        opacity:0;
+        transform:scale(.2) rotate(360deg);
+    }
+}
+
+/* =========================
+   NEXT
+========================= */
+
+.next{
+    position:fixed;
+
+    left:50%;
+    bottom:20px;
+
+    transform:
+        translateX(-50%)
+        translateY(30px);
+
+    z-index:50;
+
+    padding:13px 28px;
+
+    background:white;
+
+    color:#e91e63;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    border-radius:50px;
+
+    box-shadow:
+        0 10px 25px rgba(90,0,30,.3);
+
+    opacity:0;
+
+    animation:
+        nextIn 1s ease forwards;
+
+    animation-delay:9s;
+
+    transition:.3s;
+}
+
+.next:hover{
+    transform:
+        translateX(-50%)
+        scale(1.08);
+}
+
+@keyframes nextIn{
+    to{
+        opacity:1;
+        transform:
+            translateX(-50%)
+            translateY(0);
+    }
+}
+
+/* =========================
+   MUSIC
+========================= */
+
+.music-btn{
+    position:fixed;
+
+    top:18px;
+    right:18px;
+
+    width:45px;
+    height:45px;
+
+    border:none;
+    border-radius:50%;
+
+    background:
+        rgba(255,255,255,.25);
+
+    color:white;
+
+    font-size:20px;
+
+    z-index:100;
+
+    cursor:pointer;
+
+    backdrop-filter:blur(10px);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px){
+
+    .photo{
+        width:100px;
+        height:125px;
+    }
+
+    .photo1{left:2%;top:18%;}
+    .photo2{right:2%;top:18%;}
+    .photo3{left:2%;bottom:17%;}
+    .photo4{right:2%;bottom:17%;}
+
+    .cake{
+        font-size:115px;
+    }
+
+    .flower{
+        font-size:32px;
+    }
+
+    .message h2{
+        font-size:22px;
+    }
+
+    .message p{
+        font-size:12px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     MUSIK
+========================= -->
+
+<audio id="music" autoplay loop>
+    <source src="tiktokio.com1786299944_JIpbM7I4vDkHoumdb2m0.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+    🎵
+</button>
+
+
+<!-- =========================
+     BACKGROUND HEART
+========================= -->
+
+<div class="background">
+
+    <div class="bg-heart">❤️</div>
+    <div class="bg-heart">💗</div>
+    <div class="bg-heart">💕</div>
+    <div class="bg-heart">💖</div>
+    <div class="bg-heart">💞</div>
+    <div class="bg-heart">❤️</div>
+    <div class="bg-heart">💓</div>
+
+</div>
+
+
+<!-- =========================
+     INTRO
+========================= -->
+
+<div class="intro">
+
+    <h1>
+        Ada sesuatu yang spesial... ❤️
+    </h1>
+
+    <p>
+        Tunggu sebentar ya ATIK 🌸
+    </p>
+
+</div>
+
+
+<!-- =========================
+     BUNGA
+========================= -->
+
+<div class="flowers">
+
+    <div class="flower f1">🌹</div>
+    <div class="flower f2">🌷</div>
+    <div class="flower f3">🌸</div>
+    <div class="flower f4">🌻</div>
+    <div class="flower f5">🌹</div>
+    <div class="flower f6">🌷</div>
+    <div class="flower f7">🌸</div>
+    <div class="flower f8">🌹</div>
+    <div class="flower f9">🌻</div>
+    <div class="flower f10">🌷</div>
+
+</div>
+
+
+<!-- =========================
+     4 FOTO
+========================= -->
+
+<div class="photos">
+
+    <div class="photo photo1">
+        <img src="WhatsApp Image 2026-08-08 at 12.24.23 (1).jpeg" alt="Foto ATIK 1">
+    </div>
+
+    <div class="photo photo2">
+        <img src="WhatsApp Image 2026-08-08 at 12.24.23 (2).jpeg" alt="Foto ATIK 2">
+    </div>
+
+    <div class="photo photo3">
+        <img src="WhatsApp Image 2026-08-10 at 01.58.44.jpeg" alt="Foto ATIK 3">
+    </div>
+
+    <div class="photo photo4">
+        <img src="WhatsApp Image 2026-08-08 at 12.24.23.jpeg" alt="Foto ATIK 4">
+    </div>
+
+</div>
+
+
+<!-- =========================
+     SPARKLE
+========================= -->
+
+<div class="sparkles">
+
+    <div class="sparkle s1">✨</div>
+    <div class="sparkle s2">💫</div>
+    <div class="sparkle s3">✨</div>
+    <div class="sparkle s4">⭐</div>
+
+</div>
+
+
+<!-- =========================
+     KUE
+========================= -->
+
+<div class="cake-area">
+
+    <div class="candle-glow"></div>
+
+    <div class="candles">
+
+        <div class="candle">🕯️</div>
+        <div class="candle">🕯️</div>
+        <div class="candle">🕯️</div>
+
+    </div>
+
+    <div class="cake">
+        🎂
+    </div>
+
+</div>
+
+
+<!-- =========================
+     UCAPAN
+========================= -->
+
+<div class="message">
+
+    <h2>
+        🎉 Selamat Ulang Tahun, ATIK ❤️
+    </h2>
+
+    <p>
+        Semoga hari-harimu selalu dipenuhi
+        kebahagiaan, senyuman, dan hal-hal indah. 🌸
+    </p>
+
+</div>
+
+
+<!-- =========================
+     NEXT
+========================= -->
+
+<a href="halaman4.html" class="next">
+    Lanjut ke Halaman 4 ➜
+</a>
+
+
+<script>
+
+/* =========================
+   MUSIK
+========================= */
+
+const music =
+    document.getElementById("music");
+
+const musicBtn =
+    document.getElementById("musicBtn");
+
+
+/* Coba otomatis */
+
+window.addEventListener("load", function(){
+
+    music.volume = 0.7;
+
+    music.play().catch(function(){
+
+        console.log(
+            "Autoplay diblokir browser."
+        );
+
+    });
+
+});
+
+
+/*
+Fallback autoplay.
+Jika browser menolak autoplay,
+musik akan mulai ketika user
+pertama kali menyentuh halaman.
+*/
+
+document.addEventListener(
+    "click",
+    function(){
+
+        music.play().catch(function(){});
+
+    },
+    {once:true}
+);
+
+
+/* =========================
+   PLAY / PAUSE
+========================= */
+
+function toggleMusic(){
+
+    if(music.paused){
+
+        music.play();
+
+        musicBtn.innerHTML = "🎵";
+
+    }else{
+
+        music.pause();
+
+        musicBtn.innerHTML = "🔇";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

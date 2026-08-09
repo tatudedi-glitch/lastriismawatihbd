@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Untuk ATIK ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    font-family:"Segoe UI",Arial,sans-serif;
+    color:white;
+    overflow-x:hidden;
+
+    background:
+    radial-gradient(
+        circle at 50% 15%,
+        rgba(160,130,220,.25),
+        transparent 35%
+    ),
+    linear-gradient(
+        180deg,
+        #050511,
+        #111329 55%,
+        #060711
+    );
+}
+
+
+/* =========================
+   BINTANG
+========================= */
+
+.stars{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:0;
+}
+
+.star{
+    position:absolute;
+
+    width:3px;
+    height:3px;
+
+    background:white;
+    border-radius:50%;
+
+    opacity:.5;
+
+    animation:
+    twinkle 3s infinite;
+}
+
+.star:nth-child(1){
+    left:5%;
+    top:12%;
+}
+
+.star:nth-child(2){
+    left:15%;
+    top:27%;
+    animation-delay:.5s;
+}
+
+.star:nth-child(3){
+    left:25%;
+    top:8%;
+    animation-delay:1s;
+}
+
+.star:nth-child(4){
+    left:37%;
+    top:22%;
+    animation-delay:1.5s;
+}
+
+.star:nth-child(5){
+    left:51%;
+    top:12%;
+    animation-delay:.8s;
+}
+
+.star:nth-child(6){
+    left:65%;
+    top:29%;
+    animation-delay:1.8s;
+}
+
+.star:nth-child(7){
+    left:78%;
+    top:10%;
+    animation-delay:.3s;
+}
+
+.star:nth-child(8){
+    left:91%;
+    top:32%;
+    animation-delay:1.3s;
+}
+
+@keyframes twinkle{
+
+    0%,100%{
+        opacity:.2;
+        transform:scale(.7);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(1.7);
+    }
+}
+
+
+/* =========================
+   BULAN
+========================= */
+
+.moon{
+    position:fixed;
+
+    top:7%;
+    right:8%;
+
+    width:75px;
+    height:75px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle at 35% 30%,
+        white,
+        #dfe2ff 55%,
+        #adb3d6
+    );
+
+    box-shadow:
+    0 0 40px
+    rgba(220,225,255,.5);
+
+    z-index:1;
+}
+
+
+/* =========================
+   BONEKA
+========================= */
+
+.doll{
+    position:fixed;
+
+    bottom:20px;
+
+    font-size:75px;
+
+    z-index:3;
+
+    animation:
+    dollFloat 3s ease-in-out infinite;
+}
+
+.doll-left{
+    left:3%;
+}
+
+.doll-right{
+    right:3%;
+
+    animation-delay:1s;
+}
+
+@keyframes dollFloat{
+
+    0%,100%{
+        transform:
+        translateY(0)
+        rotate(-4deg);
+    }
+
+    50%{
+        transform:
+        translateY(-18px)
+        rotate(4deg);
+    }
+}
+
+
+/* =========================
+   HATI TERBANG
+========================= */
+
+.heart{
+    position:fixed;
+
+    bottom:-50px;
+
+    font-size:22px;
+
+    z-index:2;
+
+    pointer-events:none;
+
+    animation:
+    heartFloat linear forwards;
+}
+
+@keyframes heartFloat{
+
+    0%{
+        transform:
+        translateY(0)
+        scale(.5)
+        rotate(0deg);
+
+        opacity:0;
+    }
+
+    15%{
+        opacity:.9;
+    }
+
+    100%{
+        transform:
+        translateY(-110vh)
+        scale(1.4)
+        rotate(30deg);
+
+        opacity:0;
+    }
+}
+
+
+/* =========================
+   BALON
+========================= */
+
+.balloon{
+    position:fixed;
+
+    bottom:-120px;
+
+    font-size:40px;
+
+    z-index:2;
+
+    animation:
+    balloonFloat linear forwards;
+}
+
+@keyframes balloonFloat{
+
+    0%{
+        transform:
+        translateY(0)
+        rotate(-5deg);
+
+        opacity:0;
+    }
+
+    15%{
+        opacity:.8;
+    }
+
+    100%{
+        transform:
+        translateY(-120vh)
+        rotate(10deg);
+
+        opacity:0;
+    }
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+
+    position:relative;
+
+    z-index:10;
+
+    width:94%;
+    max-width:650px;
+
+    margin:auto;
+
+    padding:
+    40px 0 80px;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+
+    text-align:center;
+
+    padding:
+    35px 25px;
+
+    border-radius:35px;
+
+    background:
+    rgba(255,255,255,.07);
+
+    border:
+    1px solid
+    rgba(255,255,255,.15);
+
+    backdrop-filter:
+    blur(20px);
+
+    box-shadow:
+    0 30px 90px
+    rgba(0,0,0,.55);
+
+    animation:
+    cardIn 1s ease;
+}
+
+@keyframes cardIn{
+
+    from{
+        opacity:0;
+        transform:
+        translateY(35px)
+        scale(.92);
+    }
+
+    to{
+        opacity:1;
+        transform:
+        translateY(0)
+        scale(1);
+    }
+}
+
+
+/* =========================
+   SMALL TITLE
+========================= */
+
+.small-title{
+
+    font-size:10px;
+
+    letter-spacing:5px;
+
+    color:#aaa9c8;
+
+    text-transform:uppercase;
+}
+
+
+/* =========================
+   FOTO
+========================= */
+
+.photo-box{
+
+    position:relative;
+
+    width:190px;
+    height:190px;
+
+    margin:
+    18px auto 15px;
+}
+
+
+.photo{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:
+    5px solid
+    rgba(255,255,255,.85);
+
+    box-shadow:
+    0 0 0 8px
+    rgba(255,255,255,.05),
+
+    0 0 45px
+    rgba(210,200,255,.35);
+
+    animation:
+    photoFloat 4s ease-in-out infinite;
+}
+
+@keyframes photoFloat{
+
+    0%,100%{
+        transform:
+        translateY(0);
+    }
+
+    50%{
+        transform:
+        translateY(-8px);
+    }
+}
+
+
+/* FOTO GLOW */
+
+.photo-box::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-12px;
+
+    border-radius:50%;
+
+    border:
+    1px solid
+    rgba(255,255,255,.18);
+
+    animation:
+    rotate 8s linear infinite;
+}
+
+@keyframes rotate{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+h1{
+
+    font-size:34px;
+
+    font-weight:300;
+
+    line-height:1.3;
+
+    margin-top:10px;
+}
+
+.name{
+
+    margin-top:8px;
+
+    font-size:26px;
+
+    letter-spacing:3px;
+
+    color:#f1f0ff;
+}
+
+
+/* =========================
+   DIVIDER
+========================= */
+
+.divider{
+
+    width:100px;
+
+    height:1px;
+
+    margin:
+    20px auto;
+
+    background:
+    linear-gradient(
+        90deg,
+        transparent,
+        white,
+        transparent
+    );
+}
+
+
+/* =========================
+   UCAPAN
+========================= */
+
+.message{
+
+    color:#c9cadc;
+
+    font-size:14px;
+
+    line-height:1.9;
+}
+
+.message strong{
+    color:white;
+}
+
+
+/* =========================
+   PERTANYAAN BALIKAN
+========================= */
+
+.question-box{
+
+    margin-top:25px;
+
+    padding:
+    22px 18px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,.055);
+
+    border:
+    1px solid
+    rgba(255,255,255,.12);
+
+    animation:
+    questionPulse 3s infinite;
+}
+
+@keyframes questionPulse{
+
+    0%,100%{
+        box-shadow:
+        0 0 0
+        rgba(255,255,255,0);
+    }
+
+    50%{
+        box-shadow:
+        0 0 25px
+        rgba(220,215,255,.1);
+    }
+}
+
+.question-box .emoji{
+
+    font-size:38px;
+}
+
+.question-box h2{
+
+    margin-top:8px;
+
+    font-size:20px;
+
+    font-weight:400;
+}
+
+.question-box p{
+
+    margin-top:8px;
+
+    color:#aaaabd;
+
+    font-size:12px;
+}
+
+
+/* =========================
+   BUTTON JAWABAN
+========================= */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    margin-top:18px;
+
+    flex-wrap:wrap;
+}
+
+.answer-btn{
+
+    border:none;
+
+    padding:
+    12px 22px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.yes{
+
+    background:#eeeeff;
+
+    color:#111321;
+}
+
+.maybe{
+
+    background:
+    rgba(255,255,255,.08);
+
+    color:white;
+
+    border:
+    1px solid
+    rgba(255,255,255,.15);
+}
+
+.answer-btn:hover{
+
+    transform:
+    translateY(-4px)
+    scale(1.04);
+}
+
+
+/* =========================
+   RESPONSE
+========================= */
+
+.response{
+
+    display:none;
+
+    margin-top:18px;
+
+    color:#e1e1ef;
+
+    font-size:13px;
+
+    line-height:1.8;
+
+    animation:
+    fadeIn .7s ease;
+}
+
+.response.show{
+    display:block;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* =========================
+   FINAL BUTTON
+========================= */
+
+.final-btn{
+
+    margin-top:25px;
+
+    padding:
+    14px 28px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#eeeeff;
+
+    color:#111321;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.final-btn:hover{
+
+    transform:
+    translateY(-3px)
+    scale(1.03);
+}
+
+
+/* =========================
+   MUSIC BUTTON
+========================= */
+
+.music-btn{
+
+    position:fixed;
+
+    top:20px;
+    left:20px;
+
+    width:48px;
+    height:48px;
+
+    border-radius:50%;
+
+    border:
+    1px solid
+    rgba(255,255,255,.15);
+
+    background:
+    rgba(255,255,255,.08);
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    z-index:100;
+
+    backdrop-filter:blur(10px);
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navigation{
+
+    margin-top:22px;
+}
+
+.back{
+
+    display:inline-block;
+
+    padding:
+    11px 20px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    color:#ccccdf;
+
+    font-size:12px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    border:
+    1px solid
+    rgba(255,255,255,.14);
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px){
+
+    .container{
+        padding-top:30px;
+    }
+
+    .card{
+        padding:30px 18px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    .name{
+        font-size:22px;
+    }
+
+    .photo-box{
+        width:165px;
+        height:165px;
+    }
+
+    .doll{
+        font-size:48px;
+        bottom:10px;
+    }
+
+    .doll-left{
+        left:1%;
+    }
+
+    .doll-right{
+        right:1%;
+    }
+
+    .message{
+        font-size:13px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- =========================
+     MUSIK
+========================= -->
+
+<audio
+    id="music"
+    src="tiktokio.com1786304545_u3HZmB8CvwuG7AQTlCLp.mp3"
+    preload="auto"
+    loop>
+</audio>
+
+
+<!-- =========================
+     MUSIC BUTTON
+========================= -->
+
+<button
+    class="music-btn"
+    id="musicButton"
+    onclick="toggleMusic()">
+
+    ▶
+
+</button>
+
+
+<!-- =========================
+     BINTANG
+========================= -->
+
+<div class="stars">
+
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+
+</div>
+
+
+<div class="moon"></div>
+
+
+<!-- =========================
+     BONEKA
+========================= -->
+
+<div class="doll doll-left">
+    🧸
+</div>
+
+<div class="doll doll-right">
+    🧸
+</div>
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<div class="container">
+
+    <div class="card">
+
+
+        <div class="small-title">
+
+            khusus untukmu
+
+        </div>
+
+
+        <!-- FOTO -->
+
+        <div class="photo-box">
+
+            <img
+                src="WhatsApp Image 2026-08-08 at 12.24.23 (2) copy.jpeg"
+                alt="Foto ATIK"
+                class="photo">
+
+        </div>
+
+
+        <!-- UCAPAN -->
+
+        <h1>
+
+            🎂 Selamat Ulang Tahun 🎂
+
+        </h1>
+
+
+        <div class="name">
+
+            ATIK ❤️
+
+        </div>
+
+
+        <div class="divider"></div>
+
+
+        <div class="message">
+
+            Selamat ulang tahun untuk kamu
+            yang pernah menjadi bagian
+            dari sebuah cerita yang indah. 🤍
+
+            <br><br>
+
+            Semoga di umur yang baru ini,
+            kamu selalu diberikan
+            <strong>kebahagiaan, kesehatan,
+            rezeki, dan banyak alasan
+            untuk tersenyum.</strong> ✨
+
+            <br><br>
+
+            Dan...
+
+            <br>
+
+            <strong>
+                makasih ya sudah pernah ada.
+            </strong>
+
+            <br><br>
+
+            Makasih sudah pernah hadir,
+            pernah membuat hari-hari
+            menjadi lebih berwarna,
+            dan pernah menjadi seseorang
+            yang begitu berarti.
+
+            <br><br>
+
+            Walaupun sekarang ceritanya
+            sudah tidak sama seperti dulu,
+            kenangan baik tetaplah
+            kenangan yang baik. 🌙
+
+        </div>
+
+
+        <!-- PERTANYAAN -->
+
+        <div class="question-box">
+
+            <div class="emoji">
+                🧸😂
+            </div>
+
+            <h2>
+
+                Tapi aku punya satu pertanyaan...
+
+            </h2>
+
+            <p>
+
+                Ini serius...
+                tapi jangan dianggap serius-serius amat 😭
+
+            </p>
+
+
+            <h2>
+
+                Kapan kita balikan? 😂❤️
+
+            </h2>
+
+
+            <div class="buttons">
+
+                <button
+                    class="answer-btn yes"
+                    onclick="answerYes()">
+
+                    😂 Boleh juga
+
+                </button>
+
+
+                <button
+                    class="answer-btn maybe"
+                    onclick="answerMaybe()">
+
+                    😭 Tanya lagi nanti
+
+                </button>
+
+            </div>
+
+
+            <div
+                class="response"
+                id="response">
+            </div>
+
+        </div>
+
+
+        <!-- FINAL -->
+
+        <button
+            class="final-btn"
+            onclick="finalMessage()">
+
+            💌 Pesan Terakhir
+
+        </button>
+
+
+        <div
+            class="navigation">
+
+            <a
+                href="halaman7.html"
+                class="back">
+
+                ← Kembali ke Halaman 7
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+
+/* =========================
+   MUSIC
+========================= */
+
+const music =
+document.getElementById("music");
+
+const musicButton =
+document.getElementById(
+    "musicButton"
+);
+
+
+window.addEventListener(
+    "load",
+    function(){
+
+        music.volume = .65;
+
+        music.play()
+        .then(
+            function(){
+
+                musicButton.textContent =
+                    "❚❚";
+
+            }
+        )
+        .catch(
+            function(){
+
+                musicButton.textContent =
+                    "▶";
+
+            }
+        );
+
+    }
+);
+
+
+function toggleMusic(){
+
+    if(music.paused){
+
+        music.play();
+
+        musicButton.textContent =
+            "❚❚";
+
+    }else{
+
+        music.pause();
+
+        musicButton.textContent =
+            "▶";
+
+    }
+
+}
+
+
+/* =========================
+   JAWABAN
+========================= */
+
+function answerYes(){
+
+    const response =
+    document.getElementById(
+        "response"
+    );
+
+    response.innerHTML = `
+
+        😂😂😂
+
+        <br>
+
+        Waduh... jawabannya
+        lumayan bikin jantung
+        kerja lembur nih.
+
+        <br><br>
+
+        Berarti tinggal cari tanggal,
+        tempat, dan yang paling penting...
+
+        <br>
+
+        siapa yang mulai chat duluan? 😭❤️
+
+    `;
+
+    response.classList.add(
+        "show"
+    );
+
+}
+
+
+function answerMaybe(){
+
+    const response =
+    document.getElementById(
+        "response"
+    );
+
+    response.innerHTML = `
+
+        😭😂
+
+        <br>
+
+        Oke... berarti pertanyaannya
+        kita simpan dulu.
+
+        <br><br>
+
+        Tapi hati-hati...
+
+        <br>
+
+        pertanyaan ini bisa muncul
+        lagi tahun depan. 😂❤️
+
+    `;
+
+    response.classList.add(
+        "show"
+    );
+
+}
+
+
+/* =========================
+   PESAN TERAKHIR
+========================= */
+
+function finalMessage(){
+
+    alert(
+
+`❤️ Untuk ATIK ❤️
+
+Terima kasih sudah sampai di halaman terakhir.
+
+Makasih sudah pernah ada,
+pernah menjadi bagian dari cerita,
+dan pernah membuat banyak kenangan.
+
+Selamat ulang tahun sekali lagi. 🎂
+
+Semoga kamu selalu bahagia.
+
+Dan soal pertanyaan tadi...
+
+"Kapan kita balikan?" 😂
+
+Jawabannya boleh dipikirkan pelan-pelan. 😭❤️
+
+— dari seseorang yang masih ingat kamu 🤍`
+
+    );
+
+}
+
+
+/* =========================
+   HATI
+========================= */
+
+function createHeart(){
+
+    const heart =
+    document.createElement(
+        "div"
+    );
+
+    heart.className =
+        "heart";
+
+    const list = [
+        "❤️",
+        "🤍",
+        "💗",
+        "💖",
+        "💕",
+        "💘"
+    ];
+
+    heart.textContent =
+        list[
+            Math.floor(
+                Math.random()
+                * list.length
+            )
+        ];
+
+    heart.style.left =
+        Math.random()*100 + "%";
+
+    heart.style.animationDuration =
+        (5 + Math.random()*5) + "s";
+
+    heart.style.fontSize =
+        (15 + Math.random()*20) + "px";
+
+    document.body.appendChild(
+        heart
+    );
+
+    setTimeout(
+        ()=>{
+            heart.remove();
+        },
+        10000
+    );
+
+}
+
+setInterval(
+    createHeart,
+    700
+);
+
+
+/* =========================
+   BALON
+========================= */
+
+function createBalloon(){
+
+    const balloon =
+    document.createElement(
+        "div"
+    );
+
+    balloon.className =
+        "balloon";
+
+    const list = [
+        "🎈",
+        "🎈",
+        "🎈",
+        "🎀"
+    ];
+
+    balloon.textContent =
+        list[
+            Math.floor(
+                Math.random()
+                * list.length
+            )
+        ];
+
+    balloon.style.left =
+        Math.random()*100 + "%";
+
+    balloon.style.animationDuration =
+        (7 + Math.random()*5) + "s";
+
+    document.body.appendChild(
+        balloon
+    );
+
+    setTimeout(
+        ()=>{
+            balloon.remove();
+        },
+        13000
+    );
+
+}
+
+setInterval(
+    createBalloon,
+    1500
+);
+
+</script>
+
+</body>
+</html>

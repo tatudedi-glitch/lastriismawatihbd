@@ -1,0 +1,1898 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Balapan Kenangan ATIK ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    font-family:"Segoe UI",Arial,sans-serif;
+    color:white;
+    background:
+    radial-gradient(circle at 50% 10%,
+        rgba(120,110,180,.25),
+        transparent 35%),
+    linear-gradient(
+        180deg,
+        #050511,
+        #111126 55%,
+        #060711
+    );
+
+    overflow-x:hidden;
+}
+
+
+/* =========================
+   BINTANG
+========================= */
+
+.stars{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:0;
+}
+
+.star{
+    position:absolute;
+
+    width:3px;
+    height:3px;
+
+    background:white;
+    border-radius:50%;
+
+    opacity:.5;
+
+    animation:
+    twinkle 3s infinite;
+}
+
+.star:nth-child(1){
+    left:5%;
+    top:12%;
+}
+
+.star:nth-child(2){
+    left:15%;
+    top:28%;
+    animation-delay:.5s;
+}
+
+.star:nth-child(3){
+    left:25%;
+    top:8%;
+    animation-delay:1s;
+}
+
+.star:nth-child(4){
+    left:38%;
+    top:22%;
+    animation-delay:1.5s;
+}
+
+.star:nth-child(5){
+    left:50%;
+    top:13%;
+    animation-delay:.8s;
+}
+
+.star:nth-child(6){
+    left:65%;
+    top:30%;
+    animation-delay:1.7s;
+}
+
+.star:nth-child(7){
+    left:78%;
+    top:10%;
+    animation-delay:.3s;
+}
+
+.star:nth-child(8){
+    left:91%;
+    top:32%;
+    animation-delay:1.2s;
+}
+
+@keyframes twinkle{
+
+    0%,100%{
+        opacity:.2;
+        transform:scale(.7);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(1.7);
+    }
+}
+
+
+/* =========================
+   BULAN
+========================= */
+
+.moon{
+
+    position:fixed;
+
+    right:8%;
+    top:35px;
+
+    width:75px;
+    height:75px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle at 35% 30%,
+        white,
+        #dce0ff 55%,
+        #aeb4d7
+    );
+
+    box-shadow:
+    0 0 40px
+    rgba(220,225,255,.5);
+
+    z-index:1;
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+
+    position:relative;
+
+    z-index:5;
+
+    width:94%;
+    max-width:700px;
+
+    margin:auto;
+
+    padding:35px 0 80px;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+
+    text-align:center;
+
+    margin-bottom:20px;
+}
+
+.small-title{
+
+    color:#aaa8ca;
+
+    font-size:10px;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+}
+
+.header h1{
+
+    margin-top:8px;
+
+    font-size:32px;
+
+    font-weight:300;
+}
+
+.header p{
+
+    margin-top:8px;
+
+    color:#aaaac0;
+
+    font-size:13px;
+
+    line-height:1.7;
+}
+
+
+/* =========================
+   MUSIC BUTTON
+========================= */
+
+.music-btn{
+
+    position:fixed;
+
+    top:20px;
+    left:20px;
+
+    width:48px;
+    height:48px;
+
+    border-radius:50%;
+
+    border:
+    1px solid
+    rgba(255,255,255,.15);
+
+    background:
+    rgba(255,255,255,.08);
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    z-index:100;
+
+    backdrop-filter:blur(10px);
+}
+
+
+/* =========================
+   SCORE
+========================= */
+
+.score-box{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:12px;
+
+    font-size:13px;
+
+    color:#b5b4cc;
+}
+
+.score{
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+}
+
+
+/* =========================
+   GAME
+========================= */
+
+.game-wrapper{
+
+    position:relative;
+
+    width:100%;
+
+    height:550px;
+
+    overflow:hidden;
+
+    border-radius:30px;
+
+    border:
+    1px solid
+    rgba(255,255,255,.16);
+
+    background:#17171c;
+
+    box-shadow:
+    0 25px 70px
+    rgba(0,0,0,.5);
+}
+
+
+/* =========================
+   SKY
+========================= */
+
+.sky{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    linear-gradient(
+        180deg,
+        #11142c 0%,
+        #1d1e35 35%,
+        #24252b 100%
+    );
+}
+
+
+/* =========================
+   ROAD
+========================= */
+
+.road{
+
+    position:absolute;
+
+    left:10%;
+
+    width:80%;
+
+    height:100%;
+
+    background:
+    linear-gradient(
+        90deg,
+        #33343a,
+        #202126 12%,
+        #202126 88%,
+        #33343a
+    );
+
+    overflow:hidden;
+}
+
+
+/* =========================
+   ROAD SIDE
+========================= */
+
+.road::before,
+.road::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    width:6px;
+
+    height:100%;
+
+    background:
+    repeating-linear-gradient(
+        to bottom,
+        #eeeeee 0px,
+        #eeeeee 35px,
+        transparent 35px,
+        transparent 70px
+    );
+
+    animation:
+    roadMove .6s linear infinite;
+}
+
+.road::before{
+    left:7%;
+}
+
+.road::after{
+    right:7%;
+}
+
+
+/* =========================
+   LANE
+========================= */
+
+.lane{
+
+    position:absolute;
+
+    top:0;
+
+    width:5px;
+
+    height:100%;
+
+    background:
+    repeating-linear-gradient(
+        to bottom,
+        rgba(255,255,255,.8) 0px,
+        rgba(255,255,255,.8) 45px,
+        transparent 45px,
+        transparent 90px
+    );
+
+    animation:
+    roadMove .55s linear infinite;
+}
+
+.lane.one{
+    left:33%;
+}
+
+.lane.two{
+    left:66%;
+}
+
+@keyframes roadMove{
+
+    from{
+        background-position:
+        0 0;
+    }
+
+    to{
+        background-position:
+        0 90px;
+    }
+}
+
+
+/* =========================
+   CITY LIGHTS
+========================= */
+
+.city{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:100%;
+
+    height:150px;
+
+    pointer-events:none;
+}
+
+.building{
+
+    position:absolute;
+
+    bottom:0;
+
+    background:
+    #151622;
+
+    border-top:
+    1px solid
+    rgba(255,255,255,.05);
+}
+
+.building:nth-child(1){
+    left:0;
+    width:13%;
+    height:100px;
+}
+
+.building:nth-child(2){
+    left:14%;
+    width:10%;
+    height:140px;
+}
+
+.building:nth-child(3){
+    right:15%;
+    width:13%;
+    height:120px;
+}
+
+.building:nth-child(4){
+    right:0;
+    width:14%;
+    height:160px;
+}
+
+
+/* =========================
+   PLAYER CAR
+========================= */
+
+.car{
+
+    position:absolute;
+
+    z-index:20;
+
+    bottom:45px;
+
+    left:50%;
+
+    width:58px;
+
+    height:100px;
+
+    transform:
+    translateX(-50%);
+
+    transition:
+    left .12s ease;
+}
+
+
+/* BODY */
+
+.car-body{
+
+    position:absolute;
+
+    width:58px;
+
+    height:80px;
+
+    bottom:0;
+
+    border-radius:
+    18px 18px 12px 12px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #aaa7ff,
+        #eeeeff,
+        #aaa7ff
+    );
+
+    box-shadow:
+    0 8px 20px
+    rgba(0,0,0,.5);
+}
+
+
+/* WINDOW */
+
+.car-window{
+
+    position:absolute;
+
+    top:12px;
+
+    left:9px;
+
+    width:40px;
+
+    height:25px;
+
+    border-radius:10px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #181a31,
+        #62647e
+    );
+
+    border:
+    2px solid
+    rgba(255,255,255,.25);
+}
+
+
+/* LIGHT */
+
+.light{
+
+    position:absolute;
+
+    bottom:8px;
+
+    width:8px;
+
+    height:7px;
+
+    border-radius:3px;
+
+    background:#ff6666;
+
+}
+
+.light.left{
+    left:9px;
+}
+
+.light.right{
+    right:9px;
+}
+
+
+/* WHEELS */
+
+.wheel{
+
+    position:absolute;
+
+    width:10px;
+
+    height:25px;
+
+    background:#08080c;
+
+    border-radius:5px;
+
+    top:28px;
+}
+
+.wheel.left{
+    left:-6px;
+}
+
+.wheel.right{
+    right:-6px;
+}
+
+
+/* =========================
+   ENEMY CAR
+========================= */
+
+.enemy{
+
+    position:absolute;
+
+    width:52px;
+
+    height:90px;
+
+    z-index:15;
+
+    top:-120px;
+
+    border-radius:
+    16px 16px 10px 10px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #ff6b86,
+        #ffb0c0,
+        #ff6b86
+    );
+
+    box-shadow:
+    0 8px 20px
+    rgba(0,0,0,.45);
+}
+
+.enemy::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:8px;
+    top:12px;
+
+    width:36px;
+    height:25px;
+
+    border-radius:8px;
+
+    background:
+    #292a40;
+}
+
+.enemy::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:8px;
+    bottom:8px;
+
+    width:36px;
+    height:7px;
+
+    border-radius:5px;
+
+    background:#ffeeee;
+}
+
+
+/* =========================
+   STAR COLLECTIBLE
+========================= */
+
+.collect-star{
+
+    position:absolute;
+
+    z-index:18;
+
+    top:-80px;
+
+    width:38px;
+
+    height:38px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:32px;
+
+    filter:
+    drop-shadow(
+        0 0 12px
+        rgba(255,255,255,.7)
+    );
+
+}
+
+
+/* =========================
+   GAME MESSAGE
+========================= */
+
+.message{
+
+    position:absolute;
+
+    left:50%;
+
+    top:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    z-index:50;
+
+    width:85%;
+
+    padding:30px 20px;
+
+    text-align:center;
+
+    border-radius:25px;
+
+    background:
+    rgba(5,5,15,.88);
+
+    border:
+    1px solid
+    rgba(255,255,255,.18);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:
+    0 20px 50px
+    rgba(0,0,0,.5);
+}
+
+.message h2{
+
+    font-size:26px;
+
+    margin-bottom:10px;
+}
+
+.message p{
+
+    color:#c6c7d8;
+
+    font-size:13px;
+
+    line-height:1.7;
+
+    margin-bottom:20px;
+}
+
+.start-btn{
+
+    border:none;
+
+    padding:
+    13px 28px;
+
+    border-radius:50px;
+
+    background:#eeeeff;
+
+    color:#10111c;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.start-btn:hover{
+
+    transform:
+    translateY(-3px)
+    scale(1.03);
+}
+
+
+/* =========================
+   WIN
+========================= */
+
+.win{
+
+    display:none;
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:60;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    background:
+    rgba(5,5,15,.85);
+
+    backdrop-filter:blur(12px);
+}
+
+.win.show{
+
+    display:flex;
+}
+
+.win-box{
+
+    width:85%;
+
+    padding:30px;
+
+    border-radius:28px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    border:
+    1px solid
+    rgba(255,255,255,.15);
+}
+
+.win-box .emoji{
+
+    font-size:60px;
+}
+
+.win-box h2{
+
+    margin:8px 0;
+
+    font-weight:400;
+}
+
+.win-box p{
+
+    color:#c9cadb;
+
+    font-size:13px;
+
+    line-height:1.7;
+
+    margin-bottom:20px;
+}
+
+
+/* =========================
+   NEXT PAGE
+========================= */
+
+.next-page{
+
+    display:none;
+
+    margin-top:20px;
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#eeeeff;
+
+    color:#111321;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    text-decoration:none;
+}
+
+.next-page.show{
+
+    display:block;
+}
+
+
+/* =========================
+   NAV
+========================= */
+
+.navigation{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:22px;
+}
+
+.back{
+
+    padding:
+    12px 20px;
+
+    border-radius:50px;
+
+    color:#cccce0;
+
+    text-decoration:none;
+
+    font-size:12px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    border:
+    1px solid
+    rgba(255,255,255,.14);
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px){
+
+    .container{
+        padding-top:30px;
+    }
+
+    .header h1{
+        font-size:27px;
+    }
+
+    .game-wrapper{
+        height:520px;
+    }
+
+    .road{
+        left:7%;
+        width:86%;
+    }
+
+    .car{
+        width:54px;
+    }
+
+    .moon{
+        width:58px;
+        height:58px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     MUSIC
+========================= -->
+
+<audio
+    id="music"
+    src="tiktokio.com1786304545_u3HZmB8CvwuG7AQTlCLp.mp3"
+    preload="auto"
+    loop>
+</audio>
+
+
+<!-- =========================
+     STARS
+========================= -->
+
+<div class="stars">
+
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+
+</div>
+
+
+<div class="moon"></div>
+
+
+<!-- MUSIC -->
+
+<button
+    class="music-btn"
+    id="musicButton"
+    onclick="toggleMusic()">
+
+    ▶
+
+</button>
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<div class="container">
+
+
+    <div class="header">
+
+        <div class="small-title">
+            mini racing game
+        </div>
+
+        <h1>
+            Balapan Kenangan 🚗❤️
+        </h1>
+
+        <p>
+
+            Ayo ATIK! 😆<br>
+
+            Bawa mobilmu dan kumpulkan
+            <b>20 bintang ⭐</b>.<br>
+
+            Jangan sampai nabrak...
+            nanti kenangannya ikut tabrakan 😂
+
+        </p>
+
+    </div>
+
+
+    <!-- SCORE -->
+
+    <div class="score-box">
+
+        <span>
+            ⭐ Bintang terkumpul
+        </span>
+
+        <span class="score">
+            <span id="score">
+                0
+            </span>
+            / 20
+        </span>
+
+    </div>
+
+
+    <!-- =========================
+         GAME
+    ========================= -->
+
+    <div class="game-wrapper"
+         id="game">
+
+
+        <div class="sky"></div>
+
+
+        <!-- CITY -->
+
+        <div class="city">
+
+            <div class="building"></div>
+            <div class="building"></div>
+            <div class="building"></div>
+            <div class="building"></div>
+
+        </div>
+
+
+        <!-- ROAD -->
+
+        <div class="road">
+
+            <div class="lane one"></div>
+            <div class="lane two"></div>
+
+
+            <!-- PLAYER -->
+
+            <div
+                class="car"
+                id="player">
+
+                <div class="car-body">
+
+                    <div
+                        class="car-window">
+                    </div>
+
+                    <div
+                        class="light left">
+                    </div>
+
+                    <div
+                        class="light right">
+                    </div>
+
+                </div>
+
+                <div
+                    class="wheel left">
+                </div>
+
+                <div
+                    class="wheel right">
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- START MESSAGE -->
+
+        <div
+            class="message"
+            id="startMessage">
+
+            <h2>
+                🚗 Siap Balapan?
+            </h2>
+
+            <p>
+
+                Gerakkan mobil ke kiri
+                dan kanan untuk mengambil ⭐.<br>
+
+                PC: gunakan tombol
+                <b>← →</b> atau <b>A D</b>.<br>
+
+                HP: sentuh sisi kiri/kanan layar.
+
+            </p>
+
+            <button
+                class="start-btn"
+                onclick="startGame()">
+
+                🚗 MULAI BALAPAN
+
+            </button>
+
+        </div>
+
+
+        <!-- WIN -->
+
+        <div
+            class="win"
+            id="win">
+
+            <div class="win-box">
+
+                <div class="emoji">
+                    🏆🚗❤️
+                </div>
+
+                <h2>
+                    Kamu Menang!
+                </h2>
+
+                <p>
+
+                    20 bintang berhasil dikumpulkan! ⭐<br>
+
+                    Ternyata kamu jago juga
+                    kalau soal menjaga kenangan. 😂❤️
+
+                    <br><br>
+
+                    Sekarang halaman berikutnya
+                    sudah terbuka. 👀
+
+                </p>
+
+                <a
+                    href="halaman8.html"
+                    class="next-page"
+                    id="nextPage">
+
+                    🎁 Buka Halaman 8 →
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- NAV -->
+
+    <div class="navigation">
+
+        <a
+            href="halaman6.html"
+            class="back">
+
+            ← Kembali ke Halaman 6
+
+        </a>
+
+    </div>
+
+</div>
+
+
+<script>
+
+
+/* ======================================
+   ELEMENT
+====================================== */
+
+const game =
+document.getElementById("game");
+
+const player =
+document.getElementById("player");
+
+const startMessage =
+document.getElementById("startMessage");
+
+const win =
+document.getElementById("win");
+
+const nextPage =
+document.getElementById("nextPage");
+
+const scoreText =
+document.getElementById("score");
+
+const music =
+document.getElementById("music");
+
+const musicButton =
+document.getElementById("musicButton");
+
+
+/* ======================================
+   GAME VARIABLE
+====================================== */
+
+let playing = false;
+
+let score = 0;
+
+let playerX = 50;
+
+let objects = [];
+
+let gameLoop;
+
+let spawnTimer;
+
+
+/* ======================================
+   MUSIC
+====================================== */
+
+window.addEventListener(
+    "load",
+    function(){
+
+        music.volume = 0.65;
+
+        music.play()
+        .then(
+            function(){
+
+                musicButton.textContent =
+                    "❚❚";
+
+            }
+        )
+        .catch(
+            function(){
+
+                musicButton.textContent =
+                    "▶";
+
+            }
+        );
+
+    }
+);
+
+
+function toggleMusic(){
+
+    if(music.paused){
+
+        music.play();
+
+        musicButton.textContent =
+            "❚❚";
+
+    }else{
+
+        music.pause();
+
+        musicButton.textContent =
+            "▶";
+
+    }
+
+}
+
+
+/* ======================================
+   START GAME
+====================================== */
+
+function startGame(){
+
+    startMessage.style.display =
+        "none";
+
+    playing = true;
+
+    score = 0;
+
+    scoreText.textContent =
+        "0";
+
+    playerX = 50;
+
+    player.style.left =
+        playerX + "%";
+
+
+    spawnTimer =
+        setInterval(
+            spawnObject,
+            750
+        );
+
+
+    gameLoop =
+        requestAnimationFrame(
+            updateGame
+        );
+
+}
+
+
+/* ======================================
+   SPAWN OBJECT
+====================================== */
+
+function spawnObject(){
+
+    if(!playing) return;
+
+
+    const road =
+        document.querySelector(".road");
+
+
+    const object =
+        document.createElement("div");
+
+
+    const isStar =
+        Math.random() < .55;
+
+
+    if(isStar){
+
+        object.className =
+            "collect-star";
+
+        object.textContent =
+            "⭐";
+
+    }else{
+
+        object.className =
+            "enemy";
+
+    }
+
+
+    let lane =
+        Math.floor(
+            Math.random() * 3
+        );
+
+
+    let positions =
+        [20,50,80];
+
+
+    object.style.left =
+        positions[lane] + "%";
+
+
+    object.style.top =
+        "-90px";
+
+
+    road.appendChild(
+        object
+    );
+
+
+    objects.push({
+        el:object,
+        type:isStar
+        ?"star"
+        :"enemy",
+        y:-90
+    });
+
+}
+
+
+/* ======================================
+   GAME LOOP
+====================================== */
+
+function updateGame(){
+
+    if(!playing) return;
+
+
+    const playerRect =
+        player.getBoundingClientRect();
+
+
+    objects.forEach(
+        function(obj){
+
+            obj.y +=
+                obj.type === "star"
+                ?5
+                :6;
+
+
+            obj.el.style.top =
+                obj.y + "px";
+
+
+            const rect =
+                obj.el.getBoundingClientRect();
+
+
+            if(
+                isCollision(
+                    playerRect,
+                    rect
+                )
+            ){
+
+                if(
+                    obj.type === "star"
+                ){
+
+                    collectStar(obj);
+
+                }else{
+
+                    gameOver();
+
+                }
+
+            }
+
+
+            if(
+                obj.y > 600
+            ){
+
+                obj.el.remove();
+
+            }
+
+        }
+    );
+
+
+    objects =
+        objects.filter(
+            obj =>
+            obj.el.parentElement
+        );
+
+
+    gameLoop =
+        requestAnimationFrame(
+            updateGame
+        );
+
+}
+
+
+/* ======================================
+   COLLISION
+====================================== */
+
+function isCollision(a,b){
+
+    return !(
+        a.right < b.left ||
+        a.left > b.right ||
+        a.bottom < b.top ||
+        a.top > b.bottom
+    );
+
+}
+
+
+/* ======================================
+   COLLECT STAR
+====================================== */
+
+function collectStar(obj){
+
+    obj.el.remove();
+
+
+    score++;
+
+    scoreText.textContent =
+        score;
+
+
+    if(score >= 20){
+
+        winGame();
+
+    }
+
+}
+
+
+/* ======================================
+   GAME OVER
+====================================== */
+
+function gameOver(){
+
+    playing = false;
+
+
+    clearInterval(
+        spawnTimer
+    );
+
+
+    cancelAnimationFrame(
+        gameLoop
+    );
+
+
+    objects.forEach(
+        obj =>
+        obj.el.remove()
+    );
+
+
+    objects = [];
+
+
+    startMessage.style.display =
+        "block";
+
+
+    startMessage.innerHTML = `
+
+        <h2>
+            💥 Waduh Nabrak! 😂
+        </h2>
+
+        <p>
+
+            Mobilnya masih aman...
+            cuma kenangannya yang sedikit
+            terguncang. 🤣<br><br>
+
+            Bintang yang terkumpul:
+            <b>${score} / 20</b>
+
+        </p>
+
+        <button
+            class="start-btn"
+            onclick="restartGame()">
+
+            🚗 Coba Lagi
+
+        </button>
+
+    `;
+
+}
+
+
+/* ======================================
+   RESTART
+====================================== */
+
+function restartGame(){
+
+    startMessage.style.display =
+        "none";
+
+    score = 0;
+
+    scoreText.textContent =
+        "0";
+
+    playerX = 50;
+
+    player.style.left =
+        "50%";
+
+    playing = true;
+
+
+    spawnTimer =
+        setInterval(
+            spawnObject,
+            750
+        );
+
+
+    gameLoop =
+        requestAnimationFrame(
+            updateGame
+        );
+
+}
+
+
+/* ======================================
+   WIN GAME
+====================================== */
+
+function winGame(){
+
+    playing = false;
+
+
+    clearInterval(
+        spawnTimer
+    );
+
+
+    cancelAnimationFrame(
+        gameLoop
+    );
+
+
+    objects.forEach(
+        obj =>
+        obj.el.remove()
+    );
+
+
+    objects = [];
+
+
+    win.classList.add(
+        "show"
+    );
+
+
+    nextPage.classList.add(
+        "show"
+    );
+
+}
+
+
+/* ======================================
+   KEYBOARD
+====================================== */
+
+document.addEventListener(
+    "keydown",
+    function(e){
+
+        if(!playing) return;
+
+
+        if(
+            e.key === "ArrowLeft" ||
+            e.key.toLowerCase() === "a"
+        ){
+
+            moveLeft();
+
+        }
+
+
+        if(
+            e.key === "ArrowRight" ||
+            e.key.toLowerCase() === "d"
+        ){
+
+            moveRight();
+
+        }
+
+    }
+);
+
+
+/* ======================================
+   MOVE
+====================================== */
+
+function moveLeft(){
+
+    playerX -= 8;
+
+
+    if(playerX < 15)
+        playerX = 15;
+
+
+    player.style.left =
+        playerX + "%";
+
+}
+
+
+function moveRight(){
+
+    playerX += 8;
+
+
+    if(playerX > 85)
+        playerX = 85;
+
+
+    player.style.left =
+        playerX + "%";
+
+}
+
+
+/* ======================================
+   TOUCH / MOBILE
+====================================== */
+
+game.addEventListener(
+    "touchstart",
+    function(e){
+
+        if(!playing) return;
+
+
+        const touch =
+            e.touches[0];
+
+
+        const rect =
+            game.getBoundingClientRect();
+
+
+        const x =
+            touch.clientX -
+            rect.left;
+
+
+        if(
+            x <
+            rect.width / 2
+        ){
+
+            moveLeft();
+
+        }else{
+
+            moveRight();
+
+        }
+
+    }
+);
+
+
+/* ======================================
+   MOUSE
+====================================== */
+
+game.addEventListener(
+    "click",
+    function(e){
+
+        if(!playing) return;
+
+
+        /*
+        Jangan gerakkan mobil ketika
+        tombol berada di atas game.
+        */
+
+        if(
+            e.target.closest(
+                ".start-btn"
+            ) ||
+            e.target.closest(
+                ".next-page"
+            )
+        ){
+
+            return;
+
+        }
+
+
+        const rect =
+            game.getBoundingClientRect();
+
+
+        const x =
+            e.clientX -
+            rect.left;
+
+
+        if(
+            x <
+            rect.width / 2
+        ){
+
+            moveLeft();
+
+        }else{
+
+            moveRight();
+
+        }
+
+    }
+);
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ATIK 🌙</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+}
+
+body{
+    overflow:hidden;
+    font-family:"Segoe UI",Arial,sans-serif;
+    color:white;
+
+    background:
+    radial-gradient(circle at 50% 20%,
+        rgba(93,101,160,.16),
+        transparent 35%),
+    linear-gradient(
+        180deg,
+        #02030a 0%,
+        #080b1c 50%,
+        #10152a 100%
+    );
+}
+
+/* =========================
+   LANGIT
+========================= */
+
+.sky{
+    position:fixed;
+    inset:0;
+    z-index:1;
+}
+
+/* =========================
+   BULAN
+========================= */
+
+.moon{
+    position:absolute;
+    top:8%;
+    right:10%;
+
+    width:100px;
+    height:100px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle at 35% 35%,
+        #fff,
+        #dfe3ff 55%,
+        #aeb5dd
+    );
+
+    box-shadow:
+    0 0 35px rgba(220,225,255,.5),
+    0 0 100px rgba(170,180,255,.2);
+
+    z-index:3;
+
+    animation:
+    moonGlow 4s ease-in-out infinite;
+}
+
+@keyframes moonGlow{
+    0%,100%{
+        box-shadow:
+        0 0 30px rgba(220,225,255,.4),
+        0 0 80px rgba(170,180,255,.15);
+    }
+
+    50%{
+        box-shadow:
+        0 0 50px rgba(220,225,255,.65),
+        0 0 120px rgba(170,180,255,.25);
+    }
+}
+
+/* =========================
+   BINTANG
+========================= */
+
+.stars{
+    position:fixed;
+    inset:0;
+    z-index:2;
+}
+
+.star{
+    position:absolute;
+
+    width:3px;
+    height:3px;
+
+    border-radius:50%;
+    background:white;
+
+    animation:
+    starBlink 3s infinite ease-in-out;
+}
+
+.star:nth-child(1){left:5%;top:15%}
+.star:nth-child(2){left:14%;top:30%;animation-delay:.8s}
+.star:nth-child(3){left:25%;top:12%;animation-delay:1.5s}
+.star:nth-child(4){left:37%;top:24%;animation-delay:.3s}
+.star:nth-child(5){left:49%;top:9%;animation-delay:1.2s}
+.star:nth-child(6){left:61%;top:27%;animation-delay:2s}
+.star:nth-child(7){left:73%;top:15%;animation-delay:.5s}
+.star:nth-child(8){left:87%;top:32%;animation-delay:1.7s}
+.star:nth-child(9){left:20%;top:48%;animation-delay:.9s}
+.star:nth-child(10){left:78%;top:48%;animation-delay:1.4s}
+.star:nth-child(11){left:91%;top:12%;animation-delay:2.2s}
+.star:nth-child(12){left:45%;top:42%;animation-delay:.6s}
+
+@keyframes starBlink{
+    0%,100%{
+        opacity:.2;
+        transform:scale(.7);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(1.8);
+    }
+}
+
+/* =========================
+   HUJAN
+========================= */
+
+.rain{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:4;
+}
+
+.drop{
+    position:absolute;
+
+    top:-100px;
+
+    width:1px;
+    height:65px;
+
+    background:
+    linear-gradient(
+        transparent,
+        rgba(180,205,255,.45)
+    );
+
+    transform:rotate(12deg);
+
+    animation:
+    falling 1s linear infinite;
+}
+
+.drop:nth-child(1){left:4%;animation-delay:.1s}
+.drop:nth-child(2){left:12%;animation-delay:.5s}
+.drop:nth-child(3){left:20%;animation-delay:.2s}
+.drop:nth-child(4){left:29%;animation-delay:.7s}
+.drop:nth-child(5){left:38%;animation-delay:.3s}
+.drop:nth-child(6){left:47%;animation-delay:.8s}
+.drop:nth-child(7){left:56%;animation-delay:.4s}
+.drop:nth-child(8){left:65%;animation-delay:.1s}
+.drop:nth-child(9){left:74%;animation-delay:.6s}
+.drop:nth-child(10){left:83%;animation-delay:.3s}
+.drop:nth-child(11){left:92%;animation-delay:.8s}
+
+@keyframes falling{
+    from{
+        transform:
+        translateY(-100px)
+        rotate(12deg);
+    }
+
+    to{
+        transform:
+        translateY(120vh)
+        rotate(12deg);
+    }
+}
+
+/* =========================
+   KOTA
+========================= */
+
+.city{
+    position:fixed;
+    bottom:0;
+    left:0;
+
+    width:100%;
+    height:25%;
+
+    background:#03040b;
+
+    clip-path:
+    polygon(
+        0 55%,
+        5% 55%,
+        5% 30%,
+        11% 30%,
+        11% 55%,
+        17% 55%,
+        17% 20%,
+        23% 20%,
+        23% 50%,
+        30% 50%,
+        30% 30%,
+        36% 30%,
+        36% 55%,
+        43% 55%,
+        43% 15%,
+        49% 15%,
+        49% 50%,
+        56% 50%,
+        56% 25%,
+        62% 25%,
+        62% 55%,
+        69% 55%,
+        69% 20%,
+        76% 20%,
+        76% 50%,
+        83% 50%,
+        83% 30%,
+        90% 30%,
+        90% 55%,
+        96% 55%,
+        96% 25%,
+        100% 25%,
+        100% 100%,
+        0 100%
+    );
+
+    z-index:5;
+}
+
+/* =========================
+   KONTEN
+========================= */
+
+.content{
+    position:fixed;
+    inset:0;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:20px;
+
+    z-index:20;
+}
+
+.small{
+    font-size:11px;
+    letter-spacing:5px;
+
+    color:#858eaf;
+
+    text-transform:uppercase;
+
+    margin-bottom:14px;
+}
+
+h1{
+    font-size:38px;
+    font-weight:300;
+
+    letter-spacing:1px;
+
+    margin-bottom:8px;
+
+    text-shadow:
+    0 0 25px
+    rgba(180,190,255,.25);
+}
+
+.name{
+    font-size:18px;
+
+    color:#cbd0ea;
+
+    letter-spacing:4px;
+
+    margin-bottom:28px;
+}
+
+/* =========================
+   PESAN
+========================= */
+
+.message-box{
+
+    width:92%;
+    max-width:680px;
+
+    min-height:230px;
+
+    padding:32px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:28px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    border:
+    1px solid
+    rgba(255,255,255,.12);
+
+    backdrop-filter:
+    blur(18px);
+
+    box-shadow:
+    0 25px 70px
+    rgba(0,0,0,.45);
+
+    animation:
+    boxAppear 1.5s ease;
+}
+
+@keyframes boxAppear{
+    from{
+        opacity:0;
+        transform:
+        translateY(30px)
+        scale(.96);
+    }
+
+    to{
+        opacity:1;
+        transform:
+        translateY(0)
+        scale(1);
+    }
+}
+
+.message{
+    transition:
+    opacity .7s ease,
+    transform .7s ease;
+}
+
+.message.hide{
+    opacity:0;
+    transform:translateY(15px);
+}
+
+.english{
+    font-size:21px;
+
+    line-height:1.7;
+
+    font-weight:300;
+
+    color:#f4f5ff;
+}
+
+.indonesia{
+    margin-top:16px;
+
+    font-size:14px;
+
+    line-height:1.7;
+
+    color:#9da6c7;
+
+    font-style:italic;
+}
+
+.heart{
+    margin-top:18px;
+
+    font-size:20px;
+
+    animation:
+    heartBeat 1.5s infinite;
+}
+
+@keyframes heartBeat{
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.2);
+    }
+}
+
+/* =========================
+   MUSIK
+========================= */
+
+.music-btn{
+    position:fixed;
+
+    top:20px;
+    left:20px;
+
+    width:48px;
+    height:48px;
+
+    border-radius:50%;
+
+    border:
+    1px solid
+    rgba(255,255,255,.15);
+
+    background:
+    rgba(255,255,255,.07);
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    z-index:100;
+
+    backdrop-filter:blur(10px);
+}
+
+.music-btn:hover{
+    transform:scale(1.08);
+}
+
+/* =========================
+   NAVIGASI
+========================= */
+
+.navigation{
+    position:fixed;
+
+    left:50%;
+    bottom:25px;
+
+    transform:
+    translateX(-50%);
+
+    display:flex;
+    gap:12px;
+
+    z-index:100;
+}
+
+.btn{
+    text-decoration:none;
+
+    padding:
+    12px 20px;
+
+    border-radius:50px;
+
+    font-size:12px;
+
+    white-space:nowrap;
+
+    transition:.3s;
+}
+
+.back{
+    color:#c8cce0;
+
+    background:
+    rgba(255,255,255,.06);
+
+    border:
+    1px solid
+    rgba(255,255,255,.15);
+}
+
+.next{
+    color:#101321;
+
+    background:#eef0ff;
+
+    box-shadow:
+    0 8px 25px
+    rgba(0,0,0,.35);
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:600px){
+
+    .moon{
+        width:70px;
+        height:70px;
+        right:8%;
+    }
+
+    h1{
+        font-size:29px;
+    }
+
+    .name{
+        font-size:15px;
+    }
+
+    .message-box{
+        min-height:260px;
+        padding:22px;
+    }
+
+    .english{
+        font-size:17px;
+    }
+
+    .indonesia{
+        font-size:13px;
+    }
+
+    .navigation{
+        width:95%;
+        justify-content:center;
+    }
+
+    .btn{
+        padding:
+        11px 14px;
+
+        font-size:10px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MUSIK -->
+<audio
+    id="music"
+    src="tiktokio.com1786302902_hwF1AwkinTQIB1M0paMM.mp3"
+    preload="auto">
+</audio>
+
+
+<!-- LANGIT -->
+<div class="sky"></div>
+
+<div class="moon"></div>
+
+
+<!-- BINTANG -->
+<div class="stars">
+
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+
+</div>
+
+
+<!-- HUJAN -->
+<div class="rain">
+
+    <span class="drop"></span>
+    <span class="drop"></span>
+    <span class="drop"></span>
+    <span class="drop"></span>
+    <span class="drop"></span>
+    <span class="drop"></span>
+    <span class="drop"></span>
+    <span class="drop"></span>
+    <span class="drop"></span>
+    <span class="drop"></span>
+    <span class="drop"></span>
+
+</div>
+
+
+<!-- KOTA -->
+<div class="city"></div>
+
+
+<!-- KONTEN -->
+<div class="content">
+
+    <div class="small">
+        A little birthday message
+    </div>
+
+    <h1>
+        Happy Birthday
+    </h1>
+
+    <div class="name">
+        ATIK 🤍
+    </div>
+
+
+    <div class="message-box">
+
+        <div
+            class="message"
+            id="message">
+
+            <div
+                class="english"
+                id="english">
+
+                Happy birthday to someone
+                who once meant so much to me.
+
+            </div>
+
+            <div
+                class="indonesia"
+                id="indonesia">
+
+                Selamat ulang tahun untuk seseorang
+                yang pernah begitu berarti bagiku.
+
+            </div>
+
+            <div class="heart">
+                ♡
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- TOMBOL MUSIK -->
+<button
+    class="music-btn"
+    id="musicButton"
+    onclick="toggleMusic()">
+
+    ▶
+
+</button>
+
+
+<!-- NAVIGASI -->
+<div class="navigation">
+
+    <a
+        href="halaman4.html"
+        class="btn back">
+
+        ← Halaman 4
+
+    </a>
+
+    <a
+        href="halaman6.html"
+        class="btn next">
+
+        Halaman 6 →
+
+    </a>
+
+</div>
+
+
+<script>
+
+/* ================================
+   MUSIK
+================================ */
+
+const music =
+    document.getElementById("music");
+
+const musicButton =
+    document.getElementById(
+        "musicButton"
+    );
+
+
+/* ================================
+   PESAN
+================================ */
+
+const messages = [
+
+    {
+        time:0,
+
+        english:
+        "Happy birthday to someone who once meant so much to me.",
+
+        indonesia:
+        "Selamat ulang tahun untuk seseorang yang pernah begitu berarti bagiku."
+    },
+
+    {
+        time:7,
+
+        english:
+        "I may not be beside you anymore, but I still hope your days are filled with happiness.",
+
+        indonesia:
+        "Mungkin aku sudah tidak lagi berada di sampingmu, tapi aku tetap berharap hari-harimu dipenuhi kebahagiaan."
+    },
+
+    {
+        time:15,
+
+        english:
+        "Sometimes, memories stay even when people choose different paths.",
+
+        indonesia:
+        "Terkadang, kenangan tetap tinggal meskipun kita memilih jalan yang berbeda."
+    },
+
+    {
+        time:23,
+
+        english:
+        "I miss the moments we shared, even though I know they belong to the past.",
+
+        indonesia:
+        "Aku merindukan momen-momen yang pernah kita lalui, meskipun aku tahu semuanya sudah menjadi masa lalu."
+    },
+
+    {
+        time:32,
+
+        english:
+        "Maybe we were not meant to stay together, but I am grateful that I once knew you.",
+
+        indonesia:
+        "Mungkin kita memang tidak ditakdirkan untuk tetap bersama, tapi aku bersyukur pernah mengenalmu."
+    },
+
+    {
+        time:42,
+
+        english:
+        "On your special day, I only wish that life treats you kindly.",
+
+        indonesia:
+        "Di hari spesialmu, aku hanya berharap hidup selalu memperlakukanmu dengan baik."
+    },
+
+    {
+        time:51,
+
+        english:
+        "May you find someone who can make you smile, even on your darkest days.",
+
+        indonesia:
+        "Semoga kamu menemukan seseorang yang mampu membuatmu tersenyum, bahkan di hari-hari tergelapmu."
+    },
+
+    {
+        time:61,
+
+        english:
+        "And if someday you remember me, I hope you remember the good things.",
+
+        indonesia:
+        "Dan jika suatu hari nanti kamu mengingatku, semoga yang kamu ingat adalah hal-hal baik."
+    },
+
+    {
+        time:72,
+
+        english:
+        "Happy birthday, ATIK. Take care of yourself and keep smiling.",
+
+        indonesia:
+        "Selamat ulang tahun, ATIK. Jaga dirimu baik-baik dan tetaplah tersenyum."
+    },
+
+    {
+        time:84,
+
+        english:
+        "Even from a distance, I will always wish you happiness.",
+
+        indonesia:
+        "Meskipun dari kejauhan, aku akan selalu mendoakan kebahagiaanmu."
+    },
+
+    {
+        time:96,
+
+        english:
+        "Goodbye is sometimes painful, but wishing you happiness never is.",
+
+        indonesia:
+        "Perpisahan terkadang menyakitkan, tetapi mendoakan kebahagiaanmu tidak pernah salah."
+    }
+
+];
+
+
+const message =
+    document.getElementById(
+        "message"
+    );
+
+const english =
+    document.getElementById(
+        "english"
+    );
+
+const indonesia =
+    document.getElementById(
+        "indonesia"
+    );
+
+
+let lastMessage = -1;
+
+
+/* ================================
+   GANTI PESAN SESUAI WAKTU MUSIK
+================================ */
+
+music.addEventListener(
+    "timeupdate",
+    function(){
+
+        const currentTime =
+            music.currentTime;
+
+        let index = 0;
+
+        for(
+            let i=0;
+            i<messages.length;
+            i++
+        ){
+
+            if(
+                currentTime >=
+                messages[i].time
+            ){
+
+                index=i;
+
+            }
+
+        }
+
+
+        if(index !== lastMessage){
+
+            lastMessage=index;
+
+            message.classList.add(
+                "hide"
+            );
+
+
+            setTimeout(
+                function(){
+
+                    english.textContent =
+                        messages[index]
+                        .english;
+
+                    indonesia.textContent =
+                        messages[index]
+                        .indonesia;
+
+                    message.classList.remove(
+                        "hide"
+                    );
+
+                },
+                600
+            );
+
+        }
+
+    }
+);
+
+
+/* ================================
+   AUTOPLAY
+================================ */
+
+window.addEventListener(
+    "load",
+    function(){
+
+        music.volume=.7;
+
+        music.play()
+        .then(
+            function(){
+
+                musicButton.textContent=
+                    "❚❚";
+
+            }
+        )
+        .catch(
+            function(){
+
+                musicButton.textContent=
+                    "▶";
+
+            }
+        );
+
+    }
+);
+
+
+/* ================================
+   PLAY / PAUSE
+================================ */
+
+function toggleMusic(){
+
+    if(music.paused){
+
+        music.play();
+
+        musicButton.textContent=
+            "❚❚";
+
+    }else{
+
+        music.pause();
+
+        musicButton.textContent=
+            "▶";
+
+    }
+
+}
+
+
+/* ================================
+   JIKA LAGU SELESAI
+================================ */
+
+music.addEventListener(
+    "ended",
+    function(){
+
+        musicButton.textContent=
+            "▶";
+
+    }
+);
+
+</script>
+
+</body>
+</html>

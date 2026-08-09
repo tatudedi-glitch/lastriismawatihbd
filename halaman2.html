@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rahasia Untuk ATIK ❤️</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+
+            min-height: 100vh;
+
+            overflow: hidden;
+
+            font-family: "Segoe UI", sans-serif;
+
+            background:
+                radial-gradient(
+                    circle at 20% 20%,
+                    #ffc1d6,
+                    transparent 35%
+                ),
+
+                radial-gradient(
+                    circle at 80% 80%,
+                    #ff9fba,
+                    transparent 35%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #ff5c8a,
+                    #ff91b5
+                );
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            color: white;
+        }
+
+
+        /* =========================
+           BACKGROUND HATI
+        ========================= */
+
+        .background {
+
+            position: fixed;
+
+            inset: 0;
+
+            overflow: hidden;
+
+            pointer-events: none;
+        }
+
+
+        .heart {
+
+            position: absolute;
+
+            bottom: -50px;
+
+            font-size: 25px;
+
+            animation:
+                floating 8s linear infinite;
+
+            opacity: 0.8;
+        }
+
+
+        .heart:nth-child(1) {
+            left: 5%;
+            animation-delay: 0s;
+        }
+
+        .heart:nth-child(2) {
+            left: 20%;
+            animation-delay: 2s;
+        }
+
+        .heart:nth-child(3) {
+            left: 40%;
+            animation-delay: 4s;
+        }
+
+        .heart:nth-child(4) {
+            left: 60%;
+            animation-delay: 1s;
+        }
+
+        .heart:nth-child(5) {
+            left: 80%;
+            animation-delay: 3s;
+        }
+
+        .heart:nth-child(6) {
+            left: 95%;
+            animation-delay: 5s;
+        }
+
+
+        @keyframes floating {
+
+            0% {
+
+                transform:
+                    translateY(0)
+                    rotate(0deg);
+
+                opacity: 0;
+            }
+
+            20% {
+                opacity: 1;
+            }
+
+            100% {
+
+                transform:
+                    translateY(-110vh)
+                    rotate(360deg);
+
+                opacity: 0;
+            }
+        }
+
+
+        /* =========================
+           CARD
+        ========================= */
+
+        .card {
+
+            position: relative;
+
+            z-index: 10;
+
+            width: 90%;
+
+            max-width: 430px;
+
+            padding: 35px 25px;
+
+            text-align: center;
+
+            background:
+                rgba(255,255,255,0.18);
+
+            backdrop-filter:
+                blur(15px);
+
+            border:
+                1px solid
+                rgba(255,255,255,0.4);
+
+            border-radius: 30px;
+
+            box-shadow:
+                0 20px 60px
+                rgba(100,0,40,0.3);
+        }
+
+
+        /* =========================
+           JUDUL
+        ========================= */
+
+        .lock {
+
+            font-size: 55px;
+
+            margin-bottom: 10px;
+
+            animation:
+                pulse 2s infinite;
+        }
+
+
+        @keyframes pulse {
+
+            50% {
+
+                transform:
+                    scale(1.12);
+            }
+        }
+
+
+        h1 {
+
+            font-size: 30px;
+
+            margin-bottom: 5px;
+
+            text-shadow:
+                0 4px 15px
+                rgba(100,0,40,0.4);
+        }
+
+
+        .name {
+
+            font-size: 25px;
+
+            font-weight: bold;
+
+            letter-spacing: 4px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .description {
+
+            font-size: 14px;
+
+            line-height: 1.7;
+
+            margin-bottom: 25px;
+        }
+
+
+        /* =========================
+           PIN
+        ========================= */
+
+        .pin-title {
+
+            font-size: 14px;
+
+            margin-bottom: 12px;
+        }
+
+
+        .pin-input {
+
+            width: 100%;
+
+            padding: 15px;
+
+            border: none;
+
+            outline: none;
+
+            border-radius: 15px;
+
+            text-align: center;
+
+            font-size: 24px;
+
+            letter-spacing: 10px;
+
+            color: #e91e63;
+
+            background: white;
+
+            box-shadow:
+                0 8px 20px
+                rgba(100,0,40,0.2);
+        }
+
+
+        .pin-input::placeholder {
+
+            color: #bbb;
+
+            letter-spacing: 3px;
+
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           TOMBOL BUKA
+        ========================= */
+
+        .open-btn {
+
+            width: 100%;
+
+            margin-top: 15px;
+
+            padding: 14px;
+
+            border: none;
+
+            border-radius: 50px;
+
+            background: white;
+
+            color: #e91e63;
+
+            font-size: 16px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 8px 20px
+                rgba(100,0,40,0.25);
+
+            transition: 0.3s;
+        }
+
+
+        .open-btn:hover {
+
+            transform:
+                scale(1.04);
+
+            background:
+                #fff0f5;
+        }
+
+
+        /* =========================
+           PESAN
+        ========================= */
+
+        #message {
+
+            min-height: 22px;
+
+            margin-top: 12px;
+
+            font-size: 13px;
+
+            font-weight: bold;
+        }
+
+
+        /* =========================
+           KEMBALI
+        ========================= */
+
+        .back-btn {
+
+            display: inline-block;
+
+            margin-top: 20px;
+
+            padding: 11px 22px;
+
+            border-radius: 50px;
+
+            text-decoration: none;
+
+            color: white;
+
+            background:
+                rgba(255,255,255,0.2);
+
+            border:
+                1px solid
+                rgba(255,255,255,0.5);
+
+            font-size: 13px;
+
+            transition: 0.3s;
+        }
+
+
+        .back-btn:hover {
+
+            background:
+                rgba(255,255,255,0.35);
+
+            transform:
+                translateY(-3px);
+        }
+
+
+        /* =========================
+           MUSIC
+        ========================= */
+
+        .music-info {
+
+            margin-top: 18px;
+
+            font-size: 12px;
+
+            opacity: 0.8;
+        }
+
+
+        .music-icon {
+
+            display: inline-block;
+
+            animation:
+                music 1s infinite;
+        }
+
+
+        @keyframes music {
+
+            50% {
+
+                transform:
+                    rotate(15deg)
+                    scale(1.15);
+            }
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        .footer {
+
+            margin-top: 15px;
+
+            font-size: 10px;
+
+            opacity: 0.7;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         BACKGROUND
+    ========================= -->
+
+    <div class="background">
+
+        <div class="heart">❤️</div>
+
+        <div class="heart">💗</div>
+
+        <div class="heart">💕</div>
+
+        <div class="heart">💖</div>
+
+        <div class="heart">💞</div>
+
+        <div class="heart">❤️</div>
+
+    </div>
+
+
+
+    <!-- =========================
+         MUSIK
+    ========================= -->
+
+    <audio
+        id="music"
+        autoplay
+        loop
+    >
+
+        <source
+            src="tiktokio.com1786299155_TGQU8o9PfsBYThA5eKZW.mp3"
+            type="audio/mpeg"
+        >
+
+    </audio>
+
+
+
+    <!-- =========================
+         CARD
+    ========================= -->
+
+    <div class="card">
+
+
+        <div class="lock">
+            🔐
+        </div>
+
+
+        <h1>
+            Ada Rahasia ❤️
+        </h1>
+
+
+        <div class="name">
+            ATIK
+        </div>
+
+
+        <div class="description">
+
+            Halaman ini sedikit berbeda.
+
+            <br>
+
+            Masukkan PIN yang sudah disiapkan
+            untuk melanjutkan ke halaman berikutnya. 💕
+
+        </div>
+
+
+        <div class="pin-title">
+
+            🔑 Masukkan PIN
+
+        </div>
+
+
+        <!-- INPUT PIN -->
+
+        <input
+            type="password"
+            id="pin"
+            class="pin-input"
+            maxlength="6"
+            inputmode="numeric"
+            placeholder="******"
+            onkeydown="enterKey(event)"
+        >
+
+
+        <!-- TOMBOL -->
+
+        <button
+            class="open-btn"
+            onclick="cekPIN()"
+        >
+
+            🔓 Buka Rahasia
+
+        </button>
+
+
+        <!-- PESAN -->
+
+        <div id="message"></div>
+
+
+        <!-- MUSIK -->
+
+        <div class="music-info">
+
+            <span class="music-icon">🎵</span>
+
+            Musik sedang menemani halaman ini...
+
+        </div>
+
+
+        <!-- KEMBALI -->
+
+        <a
+            href="index.html"
+            class="back-btn"
+        >
+
+            ← Kembali ke Halaman 1
+
+        </a>
+
+
+        <div class="footer">
+
+            Masukkan PIN yang benar untuk melanjutkan ❤️
+
+        </div>
+
+    </div>
+
+
+
+    <script>
+
+
+        /* =========================
+           MUSIK
+        ========================= */
+
+        const music =
+            document.getElementById("music");
+
+
+        /*
+         Browser tertentu memblokir
+         autoplay bersuara.
+
+         Kita coba play otomatis.
+        */
+
+        window.addEventListener(
+            "load",
+            function() {
+
+                music.play().catch(
+                    function() {
+
+                        console.log(
+                            "Autoplay diblokir browser."
+                        );
+
+                    }
+                );
+
+            }
+        );
+
+
+        /*
+         Kalau autoplay diblokir,
+         musik akan mulai saat user
+         pertama kali menyentuh halaman.
+        */
+
+        document.addEventListener(
+            "click",
+            function() {
+
+                music.play().catch(
+                    function() {}
+                );
+
+            },
+            { once: true }
+        );
+
+
+
+        /* =========================
+           CEK PIN
+        ========================= */
+
+        function cekPIN() {
+
+            const pin =
+                document
+                .getElementById("pin")
+                .value;
+
+            const message =
+                document
+                .getElementById("message");
+
+
+            /* PIN BENAR */
+
+            if (pin === "020906") {
+
+                message.style.color =
+                    "#ffffff";
+
+                message.innerHTML =
+                    "❤️ PIN benar... membuka halaman berikutnya ❤️";
+
+
+                /*
+                 Tunggu sedikit agar
+                 pesan terlihat sebentar,
+                 lalu masuk halaman 3.
+                */
+
+                setTimeout(
+                    function() {
+
+                        window.location.href =
+                            "halaman3.html";
+
+                    },
+                    700
+                );
+
+            }
+
+
+            /* PIN SALAH */
+
+            else {
+
+                message.style.color =
+                    "#ffe4ec";
+
+                message.innerHTML =
+                    "❌ PIN salah. Coba lagi ya ❤️";
+
+            }
+
+        }
+
+
+
+        /* =========================
+           ENTER
+        ========================= */
+
+        function enterKey(event) {
+
+            if (event.key === "Enter") {
+
+                cekPIN();
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

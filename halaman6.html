@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kenangan Kita - ATIK ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    font-family:"Segoe UI",Arial,sans-serif;
+    color:white;
+    overflow-x:hidden;
+
+    background:
+    radial-gradient(
+        circle at 50% 10%,
+        rgba(120,110,180,.25),
+        transparent 38%
+    ),
+    linear-gradient(
+        180deg,
+        #050511,
+        #111126 55%,
+        #070812
+    );
+}
+
+
+/* =========================
+   BINTANG
+========================= */
+
+.stars{
+    position:fixed;
+    inset:0;
+    z-index:0;
+    pointer-events:none;
+}
+
+.star{
+    position:absolute;
+
+    width:3px;
+    height:3px;
+
+    background:white;
+    border-radius:50%;
+
+    opacity:.5;
+
+    animation:twinkle 3s infinite;
+}
+
+.star:nth-child(1){
+    left:5%;
+    top:12%;
+}
+
+.star:nth-child(2){
+    left:15%;
+    top:30%;
+    animation-delay:.5s;
+}
+
+.star:nth-child(3){
+    left:25%;
+    top:8%;
+    animation-delay:1s;
+}
+
+.star:nth-child(4){
+    left:38%;
+    top:24%;
+    animation-delay:1.5s;
+}
+
+.star:nth-child(5){
+    left:50%;
+    top:13%;
+    animation-delay:.8s;
+}
+
+.star:nth-child(6){
+    left:64%;
+    top:29%;
+    animation-delay:1.7s;
+}
+
+.star:nth-child(7){
+    left:77%;
+    top:10%;
+    animation-delay:.3s;
+}
+
+.star:nth-child(8){
+    left:90%;
+    top:32%;
+    animation-delay:1.2s;
+}
+
+.star:nth-child(9){
+    left:20%;
+    top:55%;
+    animation-delay:.9s;
+}
+
+.star:nth-child(10){
+    left:82%;
+    top:50%;
+    animation-delay:1.5s;
+}
+
+@keyframes twinkle{
+
+    0%,100%{
+        opacity:.2;
+        transform:scale(.7);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(1.7);
+    }
+}
+
+
+/* =========================
+   BULAN
+========================= */
+
+.moon{
+
+    position:fixed;
+
+    top:45px;
+    right:8%;
+
+    width:85px;
+    height:85px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle at 35% 30%,
+        white,
+        #dfe2ff 55%,
+        #aeb4d7
+    );
+
+    box-shadow:
+    0 0 40px
+    rgba(220,225,255,.5);
+
+    z-index:1;
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+
+    position:relative;
+
+    z-index:5;
+
+    width:92%;
+    max-width:720px;
+
+    margin:auto;
+
+    padding:45px 0 100px;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+
+    text-align:center;
+
+    margin-bottom:25px;
+}
+
+.subtitle{
+
+    font-size:10px;
+
+    letter-spacing:4px;
+
+    color:#aaa8c9;
+
+    text-transform:uppercase;
+}
+
+.header h1{
+
+    margin-top:10px;
+
+    font-size:34px;
+
+    font-weight:300;
+}
+
+.header p{
+
+    margin-top:12px;
+
+    color:#aaaac0;
+
+    font-size:13px;
+
+    line-height:1.8;
+}
+
+
+/* =========================
+   SCORE
+========================= */
+
+.score-bar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:9px;
+
+    color:#aaa9c8;
+
+    font-size:12px;
+}
+
+.score{
+
+    color:white;
+
+    font-weight:bold;
+}
+
+
+/* =========================
+   PROGRESS
+========================= */
+
+.progress-bg{
+
+    width:100%;
+
+    height:7px;
+
+    border-radius:50px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    overflow:hidden;
+
+    margin-bottom:25px;
+}
+
+.progress{
+
+    width:0%;
+
+    height:100%;
+
+    background:
+    linear-gradient(
+        90deg,
+        #aaa7ff,
+        #ffffff
+    );
+
+    transition:.5s;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+
+    padding:30px;
+
+    border-radius:28px;
+
+    background:
+    rgba(255,255,255,.065);
+
+    border:
+    1px solid
+    rgba(255,255,255,.13);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+    0 25px 70px
+    rgba(0,0,0,.45);
+
+    animation:cardIn .5s ease;
+}
+
+@keyframes cardIn{
+
+    from{
+        opacity:0;
+
+        transform:
+        translateY(20px)
+        scale(.97);
+    }
+
+    to{
+        opacity:1;
+
+        transform:
+        translateY(0)
+        scale(1);
+    }
+}
+
+
+/* =========================
+   QUESTION
+========================= */
+
+.question-number{
+
+    color:#aaa7ce;
+
+    font-size:11px;
+
+    letter-spacing:3px;
+}
+
+.emoji{
+
+    font-size:42px;
+
+    margin:
+    10px 0 5px;
+}
+
+.question{
+
+    font-size:20px;
+
+    line-height:1.6;
+
+    margin-top:5px;
+}
+
+
+/* =========================
+   ANSWERS
+========================= */
+
+.answers{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:11px;
+
+    margin-top:24px;
+}
+
+.answer{
+
+    width:100%;
+
+    padding:
+    15px 17px;
+
+    border-radius:16px;
+
+    border:
+    1px solid
+    rgba(255,255,255,.12);
+
+    background:
+    rgba(255,255,255,.045);
+
+    color:white;
+
+    text-align:left;
+
+    font-size:14px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.answer:hover{
+
+    background:
+    rgba(255,255,255,.12);
+
+    transform:
+    translateX(5px);
+}
+
+.answer.selected{
+
+    background:
+    rgba(180,175,255,.2);
+
+    border-color:
+    rgba(225,225,255,.6);
+
+    transform:
+    scale(1.02);
+}
+
+
+/* =========================
+   NEXT
+========================= */
+
+.next-btn{
+
+    width:100%;
+
+    margin-top:22px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#eeeeff;
+
+    color:#111321;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.next-btn:hover{
+
+    transform:
+    translateY(-3px);
+}
+
+.next-btn:disabled{
+
+    opacity:.35;
+
+    cursor:not-allowed;
+
+    transform:none;
+}
+
+
+/* =========================
+   RESULT
+========================= */
+
+.result{
+
+    display:none;
+
+    text-align:center;
+
+    padding:
+    40px 25px;
+
+    border-radius:30px;
+
+    background:
+    rgba(255,255,255,.07);
+
+    border:
+    1px solid
+    rgba(255,255,255,.14);
+
+    backdrop-filter:blur(18px);
+
+    animation:cardIn .7s ease;
+}
+
+.result.show{
+
+    display:block;
+}
+
+.result-emoji{
+
+    font-size:65px;
+}
+
+.result-title{
+
+    margin-top:10px;
+
+    color:#aaa7ca;
+
+    font-size:11px;
+
+    letter-spacing:4px;
+}
+
+.final-score{
+
+    font-size:65px;
+
+    font-weight:300;
+
+    margin:
+    5px 0 15px;
+}
+
+.result-text{
+
+    color:#c7c9dd;
+
+    font-size:14px;
+
+    line-height:1.9;
+}
+
+.restart{
+
+    margin-top:25px;
+
+    padding:
+    12px 25px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#eeeeff;
+
+    color:#111321;
+
+    cursor:pointer;
+}
+
+
+/* =========================
+   MUSIC
+========================= */
+
+.music-btn{
+
+    position:fixed;
+
+    left:20px;
+    top:20px;
+
+    width:48px;
+    height:48px;
+
+    border-radius:50%;
+
+    border:
+    1px solid
+    rgba(255,255,255,.15);
+
+    background:
+    rgba(255,255,255,.07);
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    z-index:100;
+
+    backdrop-filter:blur(10px);
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navigation{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:12px;
+
+    margin-top:25px;
+}
+
+.nav{
+
+    text-decoration:none;
+
+    padding:
+    12px 20px;
+
+    border-radius:50px;
+
+    font-size:12px;
+
+    transition:.3s;
+}
+
+.nav:hover{
+
+    transform:
+    translateY(-3px);
+}
+
+.back{
+
+    color:#ccccdf;
+
+    background:
+    rgba(255,255,255,.05);
+
+    border:
+    1px solid
+    rgba(255,255,255,.14);
+}
+
+.next{
+
+    color:#111321;
+
+    background:#eeeeff;
+
+    font-weight:bold;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px){
+
+    .container{
+        padding-top:30px;
+    }
+
+    .header h1{
+        font-size:28px;
+    }
+
+    .question{
+        font-size:18px;
+    }
+
+    .card{
+        padding:22px;
+    }
+
+    .moon{
+        width:60px;
+        height:60px;
+        top:30px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     MUSIK
+========================= -->
+
+<audio
+    id="music"
+    src="tiktokio.com1786304545_u3HZmB8CvwuG7AQTlCLp.mp3"
+    preload="auto">
+</audio>
+
+
+<!-- =========================
+     BINTANG
+========================= -->
+
+<div class="stars">
+
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+    <span class="star"></span>
+
+</div>
+
+
+<div class="moon"></div>
+
+
+<!-- =========================
+     MUSIC BUTTON
+========================= -->
+
+<button
+    class="music-btn"
+    id="musicButton"
+    onclick="toggleMusic()">
+
+    ▶
+
+</button>
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<div class="container">
+
+
+    <div class="header">
+
+        <div class="subtitle">
+            A little game about us
+        </div>
+
+        <h1>
+            Masih Ingat Kita? 😂❤️
+        </h1>
+
+        <p>
+
+            Hai ATIK 🤍<br>
+
+            Kali ini bukan ujian...
+            cuma permainan kecil tentang
+            kenangan kita. 😆<br>
+
+            Jawab jujur ya.
+            Jangan sampai ketahuan masih kangen 😂
+
+        </p>
+
+    </div>
+
+
+    <!-- SCORE -->
+
+    <div class="score-bar">
+
+        <span id="questionCount">
+            Pertanyaan 1 / 15
+        </span>
+
+        <span>
+            ❤️
+            <span
+                class="score"
+                id="score">
+                0
+            </span>
+        </span>
+
+    </div>
+
+
+    <!-- PROGRESS -->
+
+    <div class="progress-bg">
+
+        <div
+            class="progress"
+            id="progress">
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         QUESTION CARD
+    ========================= -->
+
+    <div
+        class="card"
+        id="questionCard">
+
+
+        <div
+            class="question-number"
+            id="questionNumber">
+
+            PERTANYAAN 01
+
+        </div>
+
+
+        <div
+            class="emoji"
+            id="emoji">
+
+            😂
+
+        </div>
+
+
+        <div
+            class="question"
+            id="question">
+
+        </div>
+
+
+        <div
+            class="answers"
+            id="answers">
+
+        </div>
+
+
+        <button
+            class="next-btn"
+            id="nextBtn"
+            onclick="nextQuestion()"
+            disabled>
+
+            Pilih jawaban dulu 😂
+
+        </button>
+
+
+    </div>
+
+
+    <!-- =========================
+         RESULT
+    ========================= -->
+
+    <div
+        class="result"
+        id="result">
+
+
+        <div
+            class="result-emoji"
+            id="resultEmoji">
+
+            ❤️
+
+        </div>
+
+
+        <div class="result-title">
+
+            HASIL KENANGAN
+
+        </div>
+
+
+        <div
+            class="final-score"
+            id="finalScore">
+
+            0 / 150
+
+        </div>
+
+
+        <div
+            class="result-text"
+            id="resultText">
+
+        </div>
+
+
+        <button
+            class="restart"
+            onclick="restartGame()">
+
+            🔄 Main Lagi
+
+        </button>
+
+
+    </div>
+
+
+    <!-- =========================
+         NAVIGATION
+    ========================= -->
+
+    <div class="navigation">
+
+        <a
+            href="halaman5.html"
+            class="nav back">
+
+            ← Halaman 5
+
+        </a>
+
+
+        <a
+            href="halaman7.html"
+            class="nav next">
+
+            Halaman 7 →
+
+        </a>
+
+    </div>
+
+
+</div>
+
+
+<script>
+
+
+/* =====================================
+   15 PERTANYAAN KENANGAN + BALIKAN
+===================================== */
+
+const questions = [
+
+{
+    emoji:"😂",
+
+    q:
+    "Kalau ingat masa kita dulu, hal pertama yang bikin kamu senyum adalah...",
+
+    answers:[
+        "Obrolan kita 😂",
+        "Jalan-jalan bareng",
+        "Kenakalan aku ",
+        "Semuanya sedikit 😆"
+    ],
+
+    points:[8,9,10,10]
+},
+
+
+{
+    emoji:"🤣",
+
+    q:
+    "Menurut kamu, siapa yang dulu lebih sering bikin masalah kecil? 😜",
+
+    answers:[
+        "Aku 😇",
+        "Kamu 😂",
+        "Dua-duanya",
+        "Kita kompak bikin masalah"
+    ],
+
+    points:[8,10,10,9]
+},
+
+
+{
+    emoji:"🥹",
+
+    q:
+    "Kalau bisa mengulang satu kenangan kita, kamu paling mau mengulang...",
+
+    answers:[
+        "Hari pertama kenal",
+        "Hari paling bahagia",
+        "Momen kita ketawa bareng",
+        "Semua kalau bisa 😂"
+    ],
+
+    points:[9,10,9,10]
+},
+
+
+{
+    emoji:"😂",
+
+    q:
+    "Kalau dulu kita bertengkar karena hal sepele, sekarang kalau ingat rasanya...",
+
+    answers:[
+        "Masih kesel 😂",
+        "Malu sendiri",
+        "Malah ketawa",
+        "Ternyata lucu juga ya"
+    ],
+
+    points:[4,8,10,10]
+},
+
+
+{
+    emoji:"🤣",
+
+    q:
+    "Kalau tiba-tiba kita ketemu lagi, kemungkinan percakapan pertama adalah...",
+
+    answers:[
+        "Hai 😅",
+        "Apa kabar?",
+        "Masih suka nyebelin ya? 😂",
+        "Langsung ketawa"
+    ],
+
+    points:[7,8,10,10]
+},
+
+
+{
+    emoji:"😜",
+
+    q:
+    "ppppppppppppppppppppppppppp balikannnnnnnn",
+
+    answers:[
+        "Boleh 😆",
+        "nggak",
+        "nggak tau? 😂",
+        "hmmmmmmmm?"
+    ],
+
+    points:[9,7,10,10]
+},
+
+
+{
+    emoji:"😂",
+
+    q:
+    "Kalau kita jadi teman lagi, kira-kira bakal bisa ngobrol normal nggak?",
+
+    answers:[
+        "Bisa dong",
+        "Kayaknya susah 😂",
+        "Awalnya canggung",
+        "Lima menit juga ketawa lagi"
+    ],
+
+    points:[8,7,9,10]
+},
+
+
+{
+    emoji:"🥹",
+
+    q:
+    "Jujur sedikit... kalau ada lagu yang mengingatkan kamu sama kita, biasanya kamu...",
+
+    answers:[
+        "Langsung skip 😭",
+        "Dengerin sampai habis",
+        "Senyum sendiri",
+        "Pura-pura nggak ingat 😂"
+    ],
+
+    points:[5,9,10,8]
+},
+
+
+{
+    emoji:"🤣",
+
+    q:
+    "Kalau aku bilang 'kita dulu lumayan lucu juga ya', kamu akan jawab...",
+
+    answers:[
+        "Lumayan? Kita keren 😂",
+        "Iya juga",
+        "Jangan nostalgia terus",
+        "Kok jadi kangen ya 😭"
+    ],
+
+    points:[10,9,7,10]
+},
+
+
+{
+    emoji:"❤️",
+
+    q:
+    "Kalau kesempatan berteman dekat lagi tiba-tiba datang, kamu akan...",
+
+    answers:[
+        "Boleh dicoba",
+        "Kenapa nggak?",
+        "Lihat keadaan dulu",
+        "Gas aja 😂"
+    ],
+
+    points:[9,10,7,10]
+},
+
+
+{
+    emoji:"😂",
+
+    q:
+    "Kalau aku ngajak ketemu cuma buat ngobrol dan makan, alasan paling cocok buat kamu adalah...",
+
+    answers:[
+        "Nostalgia",
+        "Makan gratis 😂",
+        "Penasaran kabar",
+        "Kayaknya nggak butuh alasan"
+    ],
+
+    points:[9,10,9,10]
+},
+
+
+{
+    emoji:"😜",
+
+    q:
+    "Kalau kita ngobrol lagi dan ternyata masih nyambung seperti dulu, kamu akan...",
+
+    answers:[
+        "Biasa aja 😌",
+        "Ketawa terus",
+        "Mulai curiga 😂",
+        "Jangan-jangan..."
+    ],
+
+    points:[6,9,10,10]
+},
+
+
+{
+    emoji:"🥹",
+
+    q:
+    "Menurut kamu, kenangan yang baik seharusnya...",
+
+    answers:[
+        "Dilupakan",
+        "Disimpan",
+        "Dikenang sambil tersenyum",
+        "Kalau bisa dibuat lagi ❤️"
+    ],
+
+    points:[3,9,10,10]
+},
+
+
+{
+    emoji:"😂❤️",
+
+    q:
+    "Kalau aku bercanda bilang 'balikan aja yuk', kamu kemungkinan jawab...",
+
+    answers:[
+        "HAHAHA apaan 😂",
+        "Nggak tahu 😭",
+        "Dipikir dulu",
+        "Kok kayak serius? 👀"
+    ],
+
+    points:[7,8,9,10]
+},
+
+
+{
+    emoji:"❤️🥹",
+
+    q:
+    "PERTANYAAN TERAKHIR... kalau ternyata kita diberi kesempatan untuk mengenal satu sama lain lagi dari awal, kamu mau nggak?",
+
+    answers:[
+        "Mungkin 🤍",
+        "Boleh dicoba",
+        "Kenapa nggak? 😆",
+        "Kayaknya aku mau ❤️"
+    ],
+
+    points:[7,9,10,10]
+}
+
+];
+
+
+/* =====================================
+   VARIABLE
+===================================== */
+
+let current = 0;
+
+let totalScore = 0;
+
+let selected = false;
+
+
+/* =====================================
+   ELEMENT
+===================================== */
+
+const questionNumber =
+document.getElementById(
+    "questionNumber"
+);
+
+const emoji =
+document.getElementById(
+    "emoji"
+);
+
+const question =
+document.getElementById(
+    "question"
+);
+
+const answers =
+document.getElementById(
+    "answers"
+);
+
+const nextBtn =
+document.getElementById(
+    "nextBtn"
+);
+
+const progress =
+document.getElementById(
+    "progress"
+);
+
+const score =
+document.getElementById(
+    "score"
+);
+
+const questionCount =
+document.getElementById(
+    "questionCount"
+);
+
+const questionCard =
+document.getElementById(
+    "questionCard"
+);
+
+const result =
+document.getElementById(
+    "result"
+);
+
+
+/* =====================================
+   TAMPILKAN PERTANYAAN
+===================================== */
+
+function showQuestion(){
+
+    selected = false;
+
+    nextBtn.disabled = true;
+
+    nextBtn.textContent =
+        "Pilih jawaban dulu 😂";
+
+
+    const data =
+        questions[current];
+
+
+    questionNumber.textContent =
+        "PERTANYAAN " +
+        String(current + 1)
+        .padStart(2,"0");
+
+
+    questionCount.textContent =
+        "Pertanyaan " +
+        (current + 1) +
+        " / 15";
+
+
+    emoji.textContent =
+        data.emoji;
+
+
+    question.textContent =
+        data.q;
+
+
+    answers.innerHTML = "";
+
+
+    data.answers.forEach(
+        function(answer,index){
+
+            const button =
+            document.createElement(
+                "button"
+            );
+
+
+            button.className =
+                "answer";
+
+
+            button.textContent =
+                answer;
+
+
+            button.onclick =
+            function(){
+
+                chooseAnswer(
+                    button,
+                    data.points[index]
+                );
+
+            };
+
+
+            answers.appendChild(
+                button
+            );
+
+        }
+    );
+
+
+    progress.style.width =
+        (
+            current / 15 * 100
+        ) + "%";
+
+
+    questionCard.style.animation =
+        "none";
+
+    void questionCard.offsetWidth;
+
+    questionCard.style.animation =
+        "cardIn .5s ease";
+}
+
+
+/* =====================================
+   PILIH JAWABAN
+===================================== */
+
+function chooseAnswer(
+    button,
+    points
+){
+
+    if(selected) return;
+
+
+    selected = true;
+
+
+    document
+    .querySelectorAll(".answer")
+    .forEach(
+        function(btn){
+
+            btn.style.pointerEvents =
+                "none";
+
+        }
+    );
+
+
+    button.classList.add(
+        "selected"
+    );
+
+
+    totalScore += points;
+
+
+    score.textContent =
+        totalScore;
+
+
+    nextBtn.disabled = false;
+
+
+    if(current === 14){
+
+        nextBtn.textContent =
+            "Lihat Hasil ❤️";
+
+    }else{
+
+        nextBtn.textContent =
+            "Lanjut →";
+
+    }
+
+}
+
+
+/* =====================================
+   NEXT
+===================================== */
+
+function nextQuestion(){
+
+    if(!selected) return;
+
+
+    current++;
+
+
+    if(current >= 15){
+
+        showResult();
+
+    }else{
+
+        showQuestion();
+
+    }
+
+}
+
+
+/* =====================================
+   HASIL
+===================================== */
+
+function showResult(){
+
+    questionCard.style.display =
+        "none";
+
+
+    result.classList.add(
+        "show"
+    );
+
+
+    progress.style.width =
+        "100%";
+
+
+    document.getElementById(
+        "finalScore"
+    ).textContent =
+        totalScore +
+        " / 150";
+
+
+    let resultEmoji;
+
+    let resultText;
+
+
+    if(totalScore >= 140){
+
+        resultEmoji =
+            "❤️🥹";
+
+        resultText =
+            "Waduh ATIK... 😂❤️ " +
+            "Jawaban kamu bikin game ini jadi mencurigakan. " +
+            "Kayaknya kenangan kita masih punya tempat kecil " +
+            "di hati kamu. Kalau mau nostalgia lagi... " +
+            "ya siapa tahu kali ini ceritanya lebih seru. 😆❤️";
+
+    }
+
+    else if(totalScore >= 120){
+
+        resultEmoji =
+            "😂❤️";
+
+        resultText =
+            "HAHAHA! Nilainya tinggi juga. 😂 " +
+            "Berarti kenangan kita ternyata masih cukup " +
+            "seru buat dibahas. Kalau suatu hari ngobrol lagi, " +
+            "jangan pura-pura nggak kenal ya. 😜";
+
+    }
+
+    else if(totalScore >= 100){
+
+        resultEmoji =
+            "🥹🤍";
+
+        resultText =
+            "Hmm... lumayan tinggi. 👀 " +
+            "Mungkin memang ada beberapa kenangan yang " +
+            "masih bikin senyum. Nggak perlu buru-buru, " +
+            "yang penting kita pernah punya cerita yang indah. 🤍";
+
+    }
+
+    else if(totalScore >= 80){
+
+        resultEmoji =
+            "😂";
+
+        resultText =
+            "Hehehe 😂 aman... masih bisa dianggap " +
+            "game biasa. Tapi kalau setelah ini kamu " +
+            "tiba-tiba kangen, itu bukan salah game-nya ya. 😜";
+
+    }
+
+    else{
+
+        resultEmoji =
+            "🤣";
+
+        resultText =
+            "HAHAHA 😂 kayaknya kamu berusaha keras " +
+            "menyembunyikan kenangan. Tenang, game ini " +
+            "nggak akan membocorkan apa-apa. 🤫❤️";
+
+    }
+
+
+    document.getElementById(
+        "resultEmoji"
+    ).textContent =
+        resultEmoji;
+
+
+    document.getElementById(
+        "resultText"
+    ).textContent =
+        resultText;
+
+}
+
+
+/* =====================================
+   RESTART
+===================================== */
+
+function restartGame(){
+
+    current = 0;
+
+    totalScore = 0;
+
+    selected = false;
+
+
+    score.textContent =
+        "0";
+
+
+    result.classList.remove(
+        "show"
+    );
+
+
+    questionCard.style.display =
+        "block";
+
+
+    showQuestion();
+
+}
+
+
+/* =====================================
+   MUSIK
+===================================== */
+
+const music =
+document.getElementById(
+    "music"
+);
+
+const musicButton =
+document.getElementById(
+    "musicButton"
+);
+
+
+window.addEventListener(
+    "load",
+    function(){
+
+        music.volume = 0.7;
+
+
+        music.play()
+        .then(
+            function(){
+
+                musicButton.textContent =
+                    "❚❚";
+
+            }
+        )
+        .catch(
+            function(){
+
+                musicButton.textContent =
+                    "▶";
+
+            }
+        );
+
+    }
+);
+
+
+/* =====================================
+   PLAY / PAUSE
+===================================== */
+
+function toggleMusic(){
+
+    if(music.paused){
+
+        music.play();
+
+        musicButton.textContent =
+            "❚❚";
+
+    }else{
+
+        music.pause();
+
+        musicButton.textContent =
+            "▶";
+
+    }
+
+}
+
+
+music.addEventListener(
+    "ended",
+    function(){
+
+        musicButton.textContent =
+            "▶";
+
+    }
+);
+
+
+/* =====================================
+   MULAI GAME
+===================================== */
+
+showQuestion();
+
+</script>
+
+</body>
+</html>

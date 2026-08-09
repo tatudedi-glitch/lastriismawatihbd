@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Untuk Lastri Ismawati ❤️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            overflow: hidden;
+            font-family: "Segoe UI", sans-serif;
+
+            background:
+                radial-gradient(circle at 20% 20%, #ffc1d6, transparent 35%),
+                radial-gradient(circle at 80% 80%, #ff9fba, transparent 35%),
+                linear-gradient(135deg, #ff5c8a, #ff91b5);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* =========================
+           BACKGROUND
+        ========================= */
+
+        .background {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .heart {
+            position: absolute;
+            bottom: -50px;
+            font-size: 25px;
+
+            animation: floating 8s linear infinite;
+
+            opacity: 0.8;
+        }
+
+        .heart:nth-child(1) {
+            left: 5%;
+            animation-delay: 0s;
+        }
+
+        .heart:nth-child(2) {
+            left: 20%;
+            animation-delay: 2s;
+        }
+
+        .heart:nth-child(3) {
+            left: 40%;
+            animation-delay: 4s;
+        }
+
+        .heart:nth-child(4) {
+            left: 60%;
+            animation-delay: 1s;
+        }
+
+        .heart:nth-child(5) {
+            left: 80%;
+            animation-delay: 3s;
+        }
+
+        .heart:nth-child(6) {
+            left: 95%;
+            animation-delay: 5s;
+        }
+
+        @keyframes floating {
+
+            0% {
+                transform:
+                    translateY(0)
+                    rotate(0deg);
+
+                opacity: 0;
+            }
+
+            20% {
+                opacity: 1;
+            }
+
+            100% {
+                transform:
+                    translateY(-110vh)
+                    rotate(360deg);
+
+                opacity: 0;
+            }
+        }
+
+        /* =========================
+           CARD
+        ========================= */
+
+        .card {
+            position: relative;
+            z-index: 10;
+
+            width: 90%;
+            max-width: 450px;
+
+            padding: 35px 25px;
+
+            text-align: center;
+
+            background: rgba(255,255,255,0.18);
+
+            backdrop-filter: blur(15px);
+
+            border: 1px solid rgba(255,255,255,0.4);
+
+            border-radius: 30px;
+
+            box-shadow:
+                0 20px 60px rgba(100,0,40,0.3);
+
+            color: white;
+        }
+
+        /* =========================
+           TITLE
+        ========================= */
+
+        h1 {
+            font-size: 35px;
+
+            margin-bottom: 5px;
+
+            text-shadow:
+                0 4px 15px rgba(100,0,40,0.4);
+        }
+
+        .name {
+            font-size: 28px;
+
+            font-weight: bold;
+
+            letter-spacing: 4px;
+
+            margin-bottom: 12px;
+        }
+
+        .description {
+            font-size: 14px;
+
+            line-height: 1.7;
+
+            opacity: 0.95;
+        }
+
+        /* =========================
+           AMPL0P
+        ========================= */
+
+        .envelope {
+
+            width: 270px;
+            height: 180px;
+
+            position: relative;
+
+            margin: 45px auto 25px;
+
+            cursor: pointer;
+
+            perspective: 1000px;
+
+            transition: 0.4s;
+        }
+
+        .envelope:hover {
+            transform: translateY(-7px);
+        }
+
+        /* =========================
+           FOTO
+        ========================= */
+
+        .photo {
+
+            position: absolute;
+
+            left: 25px;
+            bottom: 15px;
+
+            width: 220px;
+            height: 145px;
+
+            background: white;
+
+            padding: 7px;
+
+            border-radius: 10px;
+
+            box-shadow:
+                0 8px 25px rgba(0,0,0,0.25);
+
+            z-index: 2;
+
+            transition:
+                bottom 1s ease,
+                transform 1s ease;
+        }
+
+        .photo img {
+
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            border-radius: 6px;
+
+            display: block;
+        }
+
+        /* =========================
+           BADAN AMPLOP
+        ========================= */
+
+        .envelope-body {
+
+            position: absolute;
+
+            left: 0;
+            bottom: 0;
+
+            width: 270px;
+            height: 150px;
+
+            background: #fff;
+
+            border-radius: 10px;
+
+            z-index: 3;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 10px 25px rgba(100,0,40,0.25);
+        }
+
+        /* Lipatan kiri */
+
+        .envelope-body::before {
+
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            bottom: 0;
+
+            border-left: 135px solid #ffd5e0;
+            border-top: 80px solid transparent;
+
+            z-index: 4;
+        }
+
+        /* Lipatan kanan */
+
+        .envelope-body::after {
+
+            content: "";
+
+            position: absolute;
+
+            right: 0;
+            bottom: 0;
+
+            border-right: 135px solid #ffc2d2;
+            border-top: 80px solid transparent;
+
+            z-index: 4;
+        }
+
+        /* =========================
+           PENUTUP AMPLOP
+        ========================= */
+
+        .flap {
+
+            position: absolute;
+
+            top: 0;
+            left: 0;
+
+            width: 0;
+            height: 0;
+
+            border-left: 135px solid transparent;
+            border-right: 135px solid transparent;
+
+            border-top: 100px solid #ff86a5;
+
+            transform-origin: top center;
+
+            z-index: 6;
+
+            transition:
+                transform 0.8s ease;
+        }
+
+        /* =========================
+           LOVE
+        ========================= */
+
+        .seal {
+
+            position: absolute;
+
+            left: 50%;
+            top: 68px;
+
+            transform:
+                translateX(-50%);
+
+            font-size: 38px;
+
+            z-index: 8;
+
+            transition: 0.5s;
+        }
+
+        /* =========================
+           SAAT DIBUKA
+        ========================= */
+
+        .envelope.open .flap {
+
+            transform:
+                rotateX(180deg);
+        }
+
+        .envelope.open .photo {
+
+            bottom: 125px;
+
+            transform:
+                translateY(-5px)
+                rotate(-3deg);
+
+            z-index: 7;
+        }
+
+        .envelope.open .seal {
+
+            opacity: 0;
+
+            transform:
+                translateX(-50%)
+                scale(0);
+        }
+
+        /* =========================
+           PETUNJUK
+        ========================= */
+
+        .instruction {
+
+            font-size: 13px;
+
+            margin-bottom: 20px;
+
+            animation: blink 1.5s infinite;
+        }
+
+        @keyframes blink {
+
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        /* =========================
+           NEXT BUTTON
+        ========================= */
+
+        .next {
+
+            display: inline-block;
+
+            padding: 13px 32px;
+
+            background: white;
+
+            color: #e91e63;
+
+            border-radius: 50px;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            box-shadow:
+                0 8px 20px rgba(100,0,40,0.25);
+
+            transition: 0.3s;
+        }
+
+        .next:hover {
+
+            transform: scale(1.08);
+
+            background: #fff0f5;
+        }
+
+        .next span {
+            margin-left: 8px;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        .footer {
+
+            margin-top: 18px;
+
+            font-size: 11px;
+
+            opacity: 0.75;
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+    <!-- BACKGROUND HATI -->
+
+    <div class="background">
+
+        <div class="heart">❤️</div>
+        <div class="heart">💗</div>
+        <div class="heart">💕</div>
+        <div class="heart">💖</div>
+        <div class="heart">💞</div>
+        <div class="heart">❤️</div>
+
+    </div>
+
+
+    <!-- CARD UTAMA -->
+
+    <div class="card">
+
+        <h1>
+            Untuk Kamu ❤️
+        </h1>
+
+        <div class="name">
+            Lasrti Ismawati
+        </div>
+
+        <div class="description">
+
+            Ada sedikit sesuatu yang ingin
+            aku berikan untuk kamu.
+
+            <br>
+
+            Klik amplopnya ya... 💌
+
+        </div>
+
+
+        <!-- AMPLOP -->
+
+        <div
+            class="envelope"
+            id="envelope"
+            onclick="openEnvelope()"
+        >
+
+
+            <!-- FOTO DI DALAM AMPLOP -->
+
+            <div class="photo">
+
+                <img
+                    src="WhatsApp Image 2026-08-10 at 01.58.44.jpeg"
+                    alt="Foto ATIK"
+                >
+
+            </div>
+
+
+            <!-- BADAN AMPLOP -->
+
+            <div class="envelope-body"></div>
+
+
+            <!-- PENUTUP AMPLOP -->
+
+            <div class="flap"></div>
+
+
+            <!-- LOVE -->
+
+            <div class="seal">
+                ❤️
+            </div>
+
+        </div>
+
+
+        <div class="instruction">
+
+            💌 Klik amplop untuk membuka
+
+        </div>
+
+
+        <!-- NEXT -->
+
+        <a
+            href="halaman2.html"
+            class="next"
+        >
+
+            Next
+            <span>➜</span>
+
+        </a>
+
+
+        <div class="footer">
+
+            Sebuah halaman kecil untuk sebuah kenangan ❤️
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        function openEnvelope() {
+
+            const envelope =
+                document.getElementById("envelope");
+
+            envelope.classList.toggle("open");
+
+        }
+
+    </script>
+
+</body>
+</html>
